@@ -1,0 +1,429 @@
+calendar,calendar_name,year,era,month,month_name,month_name_native,gregorian_start,gregorian_end,days
+islamic-umalqura,Hijri (Umm al-Qura),1447,AH,8,Shaʻban,شعبان,2026-01-20,2026-02-17,29
+islamic-umalqura,Hijri (Umm al-Qura),1447,AH,9,Ramadan,رمضان,2026-02-18,2026-03-19,30
+islamic-umalqura,Hijri (Umm al-Qura),1447,AH,10,Shawwal,شوال,2026-03-20,2026-04-17,29
+islamic-umalqura,Hijri (Umm al-Qura),1447,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2026-04-18,2026-05-17,30
+islamic-umalqura,Hijri (Umm al-Qura),1447,AH,12,Dhuʻl-Hijjah,ذو الحجة,2026-05-18,2026-06-15,29
+islamic-umalqura,Hijri (Umm al-Qura),1448,AH,1,Muharram,محرم,2026-06-16,2026-07-14,29
+islamic-umalqura,Hijri (Umm al-Qura),1448,AH,2,Safar,صفر,2026-07-15,2026-08-13,30
+islamic-umalqura,Hijri (Umm al-Qura),1448,AH,3,Rabiʻ I,ربيع الأول,2026-08-14,2026-09-11,29
+islamic-umalqura,Hijri (Umm al-Qura),1448,AH,4,Rabiʻ II,ربيع الآخر,2026-09-12,2026-10-11,30
+islamic-umalqura,Hijri (Umm al-Qura),1448,AH,5,Jumada I,جمادى الأولى,2026-10-12,2026-11-10,30
+islamic-umalqura,Hijri (Umm al-Qura),1448,AH,6,Jumada II,جمادى الآخرة,2026-11-11,2026-12-09,29
+islamic-umalqura,Hijri (Umm al-Qura),1448,AH,7,Rajab,رجب,2026-12-10,2027-01-08,30
+islamic-umalqura,Hijri (Umm al-Qura),1448,AH,8,Shaʻban,شعبان,2027-01-09,2027-02-07,30
+islamic-umalqura,Hijri (Umm al-Qura),1448,AH,9,Ramadan,رمضان,2027-02-08,2027-03-08,29
+islamic-umalqura,Hijri (Umm al-Qura),1448,AH,10,Shawwal,شوال,2027-03-09,2027-04-07,30
+islamic-umalqura,Hijri (Umm al-Qura),1448,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2027-04-08,2027-05-06,29
+islamic-umalqura,Hijri (Umm al-Qura),1448,AH,12,Dhuʻl-Hijjah,ذو الحجة,2027-05-07,2027-06-05,30
+islamic-umalqura,Hijri (Umm al-Qura),1449,AH,1,Muharram,محرم,2027-06-06,2027-07-04,29
+islamic-umalqura,Hijri (Umm al-Qura),1449,AH,2,Safar,صفر,2027-07-05,2027-08-02,29
+islamic-umalqura,Hijri (Umm al-Qura),1449,AH,3,Rabiʻ I,ربيع الأول,2027-08-03,2027-09-01,30
+islamic-umalqura,Hijri (Umm al-Qura),1449,AH,4,Rabiʻ II,ربيع الآخر,2027-09-02,2027-09-30,29
+islamic-umalqura,Hijri (Umm al-Qura),1449,AH,5,Jumada I,جمادى الأولى,2027-10-01,2027-10-30,30
+islamic-umalqura,Hijri (Umm al-Qura),1449,AH,6,Jumada II,جمادى الآخرة,2027-10-31,2027-11-28,29
+islamic-umalqura,Hijri (Umm al-Qura),1449,AH,7,Rajab,رجب,2027-11-29,2027-12-28,30
+islamic-umalqura,Hijri (Umm al-Qura),1449,AH,8,Shaʻban,شعبان,2027-12-29,2028-01-27,30
+islamic-umalqura,Hijri (Umm al-Qura),1449,AH,9,Ramadan,رمضان,2028-01-28,2028-02-25,29
+islamic-umalqura,Hijri (Umm al-Qura),1449,AH,10,Shawwal,شوال,2028-02-26,2028-03-26,30
+islamic-umalqura,Hijri (Umm al-Qura),1449,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2028-03-27,2028-04-25,30
+islamic-umalqura,Hijri (Umm al-Qura),1449,AH,12,Dhuʻl-Hijjah,ذو الحجة,2028-04-26,2028-05-24,29
+islamic-umalqura,Hijri (Umm al-Qura),1450,AH,1,Muharram,محرم,2028-05-25,2028-06-23,30
+islamic-umalqura,Hijri (Umm al-Qura),1450,AH,2,Safar,صفر,2028-06-24,2028-07-22,29
+islamic-umalqura,Hijri (Umm al-Qura),1450,AH,3,Rabiʻ I,ربيع الأول,2028-07-23,2028-08-21,30
+islamic-umalqura,Hijri (Umm al-Qura),1450,AH,4,Rabiʻ II,ربيع الآخر,2028-08-22,2028-09-19,29
+islamic-umalqura,Hijri (Umm al-Qura),1450,AH,5,Jumada I,جمادى الأولى,2028-09-20,2028-10-18,29
+islamic-umalqura,Hijri (Umm al-Qura),1450,AH,6,Jumada II,جمادى الآخرة,2028-10-19,2028-11-17,30
+islamic-umalqura,Hijri (Umm al-Qura),1450,AH,7,Rajab,رجب,2028-11-18,2028-12-16,29
+islamic-umalqura,Hijri (Umm al-Qura),1450,AH,8,Shaʻban,شعبان,2028-12-17,2029-01-15,30
+islamic-umalqura,Hijri (Umm al-Qura),1450,AH,9,Ramadan,رمضان,2029-01-16,2029-02-13,29
+islamic-umalqura,Hijri (Umm al-Qura),1450,AH,10,Shawwal,شوال,2029-02-14,2029-03-15,30
+islamic-umalqura,Hijri (Umm al-Qura),1450,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2029-03-16,2029-04-14,30
+islamic-umalqura,Hijri (Umm al-Qura),1450,AH,12,Dhuʻl-Hijjah,ذو الحجة,2029-04-15,2029-05-13,29
+islamic-umalqura,Hijri (Umm al-Qura),1451,AH,1,Muharram,محرم,2029-05-14,2029-06-12,30
+islamic-umalqura,Hijri (Umm al-Qura),1451,AH,2,Safar,صفر,2029-06-13,2029-07-12,30
+islamic-umalqura,Hijri (Umm al-Qura),1451,AH,3,Rabiʻ I,ربيع الأول,2029-07-13,2029-08-11,30
+islamic-umalqura,Hijri (Umm al-Qura),1451,AH,4,Rabiʻ II,ربيع الآخر,2029-08-12,2029-09-09,29
+islamic-umalqura,Hijri (Umm al-Qura),1451,AH,5,Jumada I,جمادى الأولى,2029-09-10,2029-10-08,29
+islamic-umalqura,Hijri (Umm al-Qura),1451,AH,6,Jumada II,جمادى الآخرة,2029-10-09,2029-11-07,30
+islamic-umalqura,Hijri (Umm al-Qura),1451,AH,7,Rajab,رجب,2029-11-08,2029-12-06,29
+islamic-umalqura,Hijri (Umm al-Qura),1451,AH,8,Shaʻban,شعبان,2029-12-07,2030-01-04,29
+islamic-umalqura,Hijri (Umm al-Qura),1451,AH,9,Ramadan,رمضان,2030-01-05,2030-02-03,30
+islamic-umalqura,Hijri (Umm al-Qura),1451,AH,10,Shawwal,شوال,2030-02-04,2030-03-05,30
+islamic-umalqura,Hijri (Umm al-Qura),1451,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2030-03-06,2030-04-03,29
+islamic-umalqura,Hijri (Umm al-Qura),1451,AH,12,Dhuʻl-Hijjah,ذو الحجة,2030-04-04,2030-05-03,30
+islamic-umalqura,Hijri (Umm al-Qura),1452,AH,1,Muharram,محرم,2030-05-04,2030-06-02,30
+islamic-umalqura,Hijri (Umm al-Qura),1452,AH,2,Safar,صفر,2030-06-03,2030-07-01,29
+islamic-umalqura,Hijri (Umm al-Qura),1452,AH,3,Rabiʻ I,ربيع الأول,2030-07-02,2030-07-31,30
+islamic-umalqura,Hijri (Umm al-Qura),1452,AH,4,Rabiʻ II,ربيع الآخر,2030-08-01,2030-08-30,30
+islamic-umalqura,Hijri (Umm al-Qura),1452,AH,5,Jumada I,جمادى الأولى,2030-08-31,2030-09-28,29
+islamic-umalqura,Hijri (Umm al-Qura),1452,AH,6,Jumada II,جمادى الآخرة,2030-09-29,2030-10-27,29
+islamic-umalqura,Hijri (Umm al-Qura),1452,AH,7,Rajab,رجب,2030-10-28,2030-11-26,30
+islamic-umalqura,Hijri (Umm al-Qura),1452,AH,8,Shaʻban,شعبان,2030-11-27,2030-12-25,29
+islamic-umalqura,Hijri (Umm al-Qura),1452,AH,9,Ramadan,رمضان,2030-12-26,2031-01-23,29
+islamic-civil,"Hijri (civil, tabular)",1447,AH,8,Shaʻban,شعبان,2026-01-20,2026-02-17,29
+islamic-civil,"Hijri (civil, tabular)",1447,AH,9,Ramadan,رمضان,2026-02-18,2026-03-19,30
+islamic-civil,"Hijri (civil, tabular)",1447,AH,10,Shawwal,شوال,2026-03-20,2026-04-17,29
+islamic-civil,"Hijri (civil, tabular)",1447,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2026-04-18,2026-05-17,30
+islamic-civil,"Hijri (civil, tabular)",1447,AH,12,Dhuʻl-Hijjah,ذو الحجة,2026-05-18,2026-06-16,30
+islamic-civil,"Hijri (civil, tabular)",1448,AH,1,Muharram,محرم,2026-06-17,2026-07-16,30
+islamic-civil,"Hijri (civil, tabular)",1448,AH,2,Safar,صفر,2026-07-17,2026-08-14,29
+islamic-civil,"Hijri (civil, tabular)",1448,AH,3,Rabiʻ I,ربيع الأول,2026-08-15,2026-09-13,30
+islamic-civil,"Hijri (civil, tabular)",1448,AH,4,Rabiʻ II,ربيع الآخر,2026-09-14,2026-10-12,29
+islamic-civil,"Hijri (civil, tabular)",1448,AH,5,Jumada I,جمادى الأولى,2026-10-13,2026-11-11,30
+islamic-civil,"Hijri (civil, tabular)",1448,AH,6,Jumada II,جمادى الآخرة,2026-11-12,2026-12-10,29
+islamic-civil,"Hijri (civil, tabular)",1448,AH,7,Rajab,رجب,2026-12-11,2027-01-09,30
+islamic-civil,"Hijri (civil, tabular)",1448,AH,8,Shaʻban,شعبان,2027-01-10,2027-02-07,29
+islamic-civil,"Hijri (civil, tabular)",1448,AH,9,Ramadan,رمضان,2027-02-08,2027-03-09,30
+islamic-civil,"Hijri (civil, tabular)",1448,AH,10,Shawwal,شوال,2027-03-10,2027-04-07,29
+islamic-civil,"Hijri (civil, tabular)",1448,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2027-04-08,2027-05-07,30
+islamic-civil,"Hijri (civil, tabular)",1448,AH,12,Dhuʻl-Hijjah,ذو الحجة,2027-05-08,2027-06-05,29
+islamic-civil,"Hijri (civil, tabular)",1449,AH,1,Muharram,محرم,2027-06-06,2027-07-05,30
+islamic-civil,"Hijri (civil, tabular)",1449,AH,2,Safar,صفر,2027-07-06,2027-08-03,29
+islamic-civil,"Hijri (civil, tabular)",1449,AH,3,Rabiʻ I,ربيع الأول,2027-08-04,2027-09-02,30
+islamic-civil,"Hijri (civil, tabular)",1449,AH,4,Rabiʻ II,ربيع الآخر,2027-09-03,2027-10-01,29
+islamic-civil,"Hijri (civil, tabular)",1449,AH,5,Jumada I,جمادى الأولى,2027-10-02,2027-10-31,30
+islamic-civil,"Hijri (civil, tabular)",1449,AH,6,Jumada II,جمادى الآخرة,2027-11-01,2027-11-29,29
+islamic-civil,"Hijri (civil, tabular)",1449,AH,7,Rajab,رجب,2027-11-30,2027-12-29,30
+islamic-civil,"Hijri (civil, tabular)",1449,AH,8,Shaʻban,شعبان,2027-12-30,2028-01-27,29
+islamic-civil,"Hijri (civil, tabular)",1449,AH,9,Ramadan,رمضان,2028-01-28,2028-02-26,30
+islamic-civil,"Hijri (civil, tabular)",1449,AH,10,Shawwal,شوال,2028-02-27,2028-03-26,29
+islamic-civil,"Hijri (civil, tabular)",1449,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2028-03-27,2028-04-25,30
+islamic-civil,"Hijri (civil, tabular)",1449,AH,12,Dhuʻl-Hijjah,ذو الحجة,2028-04-26,2028-05-24,29
+islamic-civil,"Hijri (civil, tabular)",1450,AH,1,Muharram,محرم,2028-05-25,2028-06-23,30
+islamic-civil,"Hijri (civil, tabular)",1450,AH,2,Safar,صفر,2028-06-24,2028-07-22,29
+islamic-civil,"Hijri (civil, tabular)",1450,AH,3,Rabiʻ I,ربيع الأول,2028-07-23,2028-08-21,30
+islamic-civil,"Hijri (civil, tabular)",1450,AH,4,Rabiʻ II,ربيع الآخر,2028-08-22,2028-09-19,29
+islamic-civil,"Hijri (civil, tabular)",1450,AH,5,Jumada I,جمادى الأولى,2028-09-20,2028-10-19,30
+islamic-civil,"Hijri (civil, tabular)",1450,AH,6,Jumada II,جمادى الآخرة,2028-10-20,2028-11-17,29
+islamic-civil,"Hijri (civil, tabular)",1450,AH,7,Rajab,رجب,2028-11-18,2028-12-17,30
+islamic-civil,"Hijri (civil, tabular)",1450,AH,8,Shaʻban,شعبان,2028-12-18,2029-01-15,29
+islamic-civil,"Hijri (civil, tabular)",1450,AH,9,Ramadan,رمضان,2029-01-16,2029-02-14,30
+islamic-civil,"Hijri (civil, tabular)",1450,AH,10,Shawwal,شوال,2029-02-15,2029-03-15,29
+islamic-civil,"Hijri (civil, tabular)",1450,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2029-03-16,2029-04-14,30
+islamic-civil,"Hijri (civil, tabular)",1450,AH,12,Dhuʻl-Hijjah,ذو الحجة,2029-04-15,2029-05-14,30
+islamic-civil,"Hijri (civil, tabular)",1451,AH,1,Muharram,محرم,2029-05-15,2029-06-13,30
+islamic-civil,"Hijri (civil, tabular)",1451,AH,2,Safar,صفر,2029-06-14,2029-07-12,29
+islamic-civil,"Hijri (civil, tabular)",1451,AH,3,Rabiʻ I,ربيع الأول,2029-07-13,2029-08-11,30
+islamic-civil,"Hijri (civil, tabular)",1451,AH,4,Rabiʻ II,ربيع الآخر,2029-08-12,2029-09-09,29
+islamic-civil,"Hijri (civil, tabular)",1451,AH,5,Jumada I,جمادى الأولى,2029-09-10,2029-10-09,30
+islamic-civil,"Hijri (civil, tabular)",1451,AH,6,Jumada II,جمادى الآخرة,2029-10-10,2029-11-07,29
+islamic-civil,"Hijri (civil, tabular)",1451,AH,7,Rajab,رجب,2029-11-08,2029-12-07,30
+islamic-civil,"Hijri (civil, tabular)",1451,AH,8,Shaʻban,شعبان,2029-12-08,2030-01-05,29
+islamic-civil,"Hijri (civil, tabular)",1451,AH,9,Ramadan,رمضان,2030-01-06,2030-02-04,30
+islamic-civil,"Hijri (civil, tabular)",1451,AH,10,Shawwal,شوال,2030-02-05,2030-03-05,29
+islamic-civil,"Hijri (civil, tabular)",1451,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2030-03-06,2030-04-04,30
+islamic-civil,"Hijri (civil, tabular)",1451,AH,12,Dhuʻl-Hijjah,ذو الحجة,2030-04-05,2030-05-03,29
+islamic-civil,"Hijri (civil, tabular)",1452,AH,1,Muharram,محرم,2030-05-04,2030-06-02,30
+islamic-civil,"Hijri (civil, tabular)",1452,AH,2,Safar,صفر,2030-06-03,2030-07-01,29
+islamic-civil,"Hijri (civil, tabular)",1452,AH,3,Rabiʻ I,ربيع الأول,2030-07-02,2030-07-31,30
+islamic-civil,"Hijri (civil, tabular)",1452,AH,4,Rabiʻ II,ربيع الآخر,2030-08-01,2030-08-29,29
+islamic-civil,"Hijri (civil, tabular)",1452,AH,5,Jumada I,جمادى الأولى,2030-08-30,2030-09-28,30
+islamic-civil,"Hijri (civil, tabular)",1452,AH,6,Jumada II,جمادى الآخرة,2030-09-29,2030-10-27,29
+islamic-civil,"Hijri (civil, tabular)",1452,AH,7,Rajab,رجب,2030-10-28,2030-11-26,30
+islamic-civil,"Hijri (civil, tabular)",1452,AH,8,Shaʻban,شعبان,2030-11-27,2030-12-25,29
+islamic-civil,"Hijri (civil, tabular)",1452,AH,9,Ramadan,رمضان,2030-12-26,2031-01-24,30
+islamic,Hijri (astronomical),1447,AH,8,Shaʻban,شعبان,2026-01-19,2026-02-17,30
+islamic,Hijri (astronomical),1447,AH,9,Ramadan,رمضان,2026-02-18,2026-03-19,30
+islamic,Hijri (astronomical),1447,AH,10,Shawwal,شوال,2026-03-20,2026-04-17,29
+islamic,Hijri (astronomical),1447,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2026-04-18,2026-05-16,29
+islamic,Hijri (astronomical),1447,AH,12,Dhuʻl-Hijjah,ذو الحجة,2026-05-17,2026-06-15,30
+islamic,Hijri (astronomical),1448,AH,1,Muharram,محرم,2026-06-16,2026-07-14,29
+islamic,Hijri (astronomical),1448,AH,2,Safar,صفر,2026-07-15,2026-08-12,29
+islamic,Hijri (astronomical),1448,AH,3,Rabiʻ I,ربيع الأول,2026-08-13,2026-09-11,30
+islamic,Hijri (astronomical),1448,AH,4,Rabiʻ II,ربيع الآخر,2026-09-12,2026-10-10,29
+islamic,Hijri (astronomical),1448,AH,5,Jumada I,جمادى الأولى,2026-10-11,2026-11-09,30
+islamic,Hijri (astronomical),1448,AH,6,Jumada II,جمادى الآخرة,2026-11-10,2026-12-09,30
+islamic,Hijri (astronomical),1448,AH,7,Rajab,رجب,2026-12-10,2027-01-07,29
+islamic,Hijri (astronomical),1448,AH,8,Shaʻban,شعبان,2027-01-08,2027-02-06,30
+islamic,Hijri (astronomical),1448,AH,9,Ramadan,رمضان,2027-02-07,2027-03-08,30
+islamic,Hijri (astronomical),1448,AH,10,Shawwal,شوال,2027-03-09,2027-04-07,30
+islamic,Hijri (astronomical),1448,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2027-04-08,2027-05-06,29
+islamic,Hijri (astronomical),1448,AH,12,Dhuʻl-Hijjah,ذو الحجة,2027-05-07,2027-06-04,29
+islamic,Hijri (astronomical),1449,AH,1,Muharram,محرم,2027-06-05,2027-07-04,30
+islamic,Hijri (astronomical),1449,AH,2,Safar,صفر,2027-07-05,2027-08-02,29
+islamic,Hijri (astronomical),1449,AH,3,Rabiʻ I,ربيع الأول,2027-08-03,2027-08-31,29
+islamic,Hijri (astronomical),1449,AH,4,Rabiʻ II,ربيع الآخر,2027-09-01,2027-09-30,30
+islamic,Hijri (astronomical),1449,AH,5,Jumada I,جمادى الأولى,2027-10-01,2027-10-29,29
+islamic,Hijri (astronomical),1449,AH,6,Jumada II,جمادى الآخرة,2027-10-30,2027-11-28,30
+islamic,Hijri (astronomical),1449,AH,7,Rajab,رجب,2027-11-29,2027-12-27,29
+islamic,Hijri (astronomical),1449,AH,8,Shaʻban,شعبان,2027-12-28,2028-01-26,30
+islamic,Hijri (astronomical),1449,AH,9,Ramadan,رمضان,2028-01-27,2028-02-25,30
+islamic,Hijri (astronomical),1449,AH,10,Shawwal,شوال,2028-02-26,2028-03-26,30
+islamic,Hijri (astronomical),1449,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2028-03-27,2028-04-24,29
+islamic,Hijri (astronomical),1449,AH,12,Dhuʻl-Hijjah,ذو الحجة,2028-04-25,2028-05-24,30
+islamic,Hijri (astronomical),1450,AH,1,Muharram,محرم,2028-05-25,2028-06-22,29
+islamic,Hijri (astronomical),1450,AH,2,Safar,صفر,2028-06-23,2028-07-22,30
+islamic,Hijri (astronomical),1450,AH,3,Rabiʻ I,ربيع الأول,2028-07-23,2028-08-20,29
+islamic,Hijri (astronomical),1450,AH,4,Rabiʻ II,ربيع الآخر,2028-08-21,2028-09-18,29
+islamic,Hijri (astronomical),1450,AH,5,Jumada I,جمادى الأولى,2028-09-19,2028-10-18,30
+islamic,Hijri (astronomical),1450,AH,6,Jumada II,جمادى الآخرة,2028-10-19,2028-11-16,29
+islamic,Hijri (astronomical),1450,AH,7,Rajab,رجب,2028-11-17,2028-12-16,30
+islamic,Hijri (astronomical),1450,AH,8,Shaʻban,شعبان,2028-12-17,2029-01-14,29
+islamic,Hijri (astronomical),1450,AH,9,Ramadan,رمضان,2029-01-15,2029-02-13,30
+islamic,Hijri (astronomical),1450,AH,10,Shawwal,شوال,2029-02-14,2029-03-15,30
+islamic,Hijri (astronomical),1450,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2029-03-16,2029-04-13,29
+islamic,Hijri (astronomical),1450,AH,12,Dhuʻl-Hijjah,ذو الحجة,2029-04-14,2029-05-13,30
+islamic,Hijri (astronomical),1451,AH,1,Muharram,محرم,2029-05-14,2029-06-12,30
+islamic,Hijri (astronomical),1451,AH,2,Safar,صفر,2029-06-13,2029-07-11,29
+islamic,Hijri (astronomical),1451,AH,3,Rabiʻ I,ربيع الأول,2029-07-12,2029-08-10,30
+islamic,Hijri (astronomical),1451,AH,4,Rabiʻ II,ربيع الآخر,2029-08-11,2029-09-08,29
+islamic,Hijri (astronomical),1451,AH,5,Jumada I,جمادى الأولى,2029-09-09,2029-10-07,29
+islamic,Hijri (astronomical),1451,AH,6,Jumada II,جمادى الآخرة,2029-10-08,2029-11-06,30
+islamic,Hijri (astronomical),1451,AH,7,Rajab,رجب,2029-11-07,2029-12-05,29
+islamic,Hijri (astronomical),1451,AH,8,Shaʻban,شعبان,2029-12-06,2030-01-04,30
+islamic,Hijri (astronomical),1451,AH,9,Ramadan,رمضان,2030-01-05,2030-02-02,29
+islamic,Hijri (astronomical),1451,AH,10,Shawwal,شوال,2030-02-03,2030-03-04,30
+islamic,Hijri (astronomical),1451,AH,11,Dhuʻl-Qiʻdah,ذو القعدة,2030-03-05,2030-04-02,29
+islamic,Hijri (astronomical),1451,AH,12,Dhuʻl-Hijjah,ذو الحجة,2030-04-03,2030-05-02,30
+islamic,Hijri (astronomical),1452,AH,1,Muharram,محرم,2030-05-03,2030-06-01,30
+islamic,Hijri (astronomical),1452,AH,2,Safar,صفر,2030-06-02,2030-06-30,29
+islamic,Hijri (astronomical),1452,AH,3,Rabiʻ I,ربيع الأول,2030-07-01,2030-07-30,30
+islamic,Hijri (astronomical),1452,AH,4,Rabiʻ II,ربيع الآخر,2030-07-31,2030-08-28,29
+islamic,Hijri (astronomical),1452,AH,5,Jumada I,جمادى الأولى,2030-08-29,2030-09-27,30
+islamic,Hijri (astronomical),1452,AH,6,Jumada II,جمادى الآخرة,2030-09-28,2030-10-26,29
+islamic,Hijri (astronomical),1452,AH,7,Rajab,رجب,2030-10-27,2030-11-25,30
+islamic,Hijri (astronomical),1452,AH,8,Shaʻban,شعبان,2030-11-26,2030-12-24,29
+islamic,Hijri (astronomical),1452,AH,9,Ramadan,رمضان,2030-12-25,2031-01-23,30
+hebrew,Hebrew,5786,AM,5,Shevat,שבט,2026-01-19,2026-02-17,30
+hebrew,Hebrew,5786,AM,6,Adar,אדר,2026-02-18,2026-03-18,29
+hebrew,Hebrew,5786,AM,7,Nisan,ניסן,2026-03-19,2026-04-17,30
+hebrew,Hebrew,5786,AM,8,Iyar,אייר,2026-04-18,2026-05-16,29
+hebrew,Hebrew,5786,AM,9,Sivan,סיוון,2026-05-17,2026-06-15,30
+hebrew,Hebrew,5786,AM,10,Tamuz,תמוז,2026-06-16,2026-07-14,29
+hebrew,Hebrew,5786,AM,11,Av,אב,2026-07-15,2026-08-13,30
+hebrew,Hebrew,5786,AM,12,Elul,אלול,2026-08-14,2026-09-11,29
+hebrew,Hebrew,5787,AM,1,Tishri,תשרי,2026-09-12,2026-10-11,30
+hebrew,Hebrew,5787,AM,2,Heshvan,חשוון,2026-10-12,2026-11-10,30
+hebrew,Hebrew,5787,AM,3,Kislev,כסלו,2026-11-11,2026-12-10,30
+hebrew,Hebrew,5787,AM,4,Tevet,טבת,2026-12-11,2027-01-08,29
+hebrew,Hebrew,5787,AM,5,Shevat,שבט,2027-01-09,2027-02-07,30
+hebrew,Hebrew,5787,AM,6,Adar I,אדר א׳,2027-02-08,2027-03-09,30
+hebrew,Hebrew,5787,AM,7,Adar II,אדר ב׳,2027-03-10,2027-04-07,29
+hebrew,Hebrew,5787,AM,8,Nisan,ניסן,2027-04-08,2027-05-07,30
+hebrew,Hebrew,5787,AM,9,Iyar,אייר,2027-05-08,2027-06-05,29
+hebrew,Hebrew,5787,AM,10,Sivan,סיוון,2027-06-06,2027-07-05,30
+hebrew,Hebrew,5787,AM,11,Tamuz,תמוז,2027-07-06,2027-08-03,29
+hebrew,Hebrew,5787,AM,12,Av,אב,2027-08-04,2027-09-02,30
+hebrew,Hebrew,5787,AM,13,Elul,אלול,2027-09-03,2027-10-01,29
+hebrew,Hebrew,5788,AM,1,Tishri,תשרי,2027-10-02,2027-10-31,30
+hebrew,Hebrew,5788,AM,2,Heshvan,חשוון,2027-11-01,2027-11-30,30
+hebrew,Hebrew,5788,AM,3,Kislev,כסלו,2027-12-01,2027-12-30,30
+hebrew,Hebrew,5788,AM,4,Tevet,טבת,2027-12-31,2028-01-28,29
+hebrew,Hebrew,5788,AM,5,Shevat,שבט,2028-01-29,2028-02-27,30
+hebrew,Hebrew,5788,AM,6,Adar,אדר,2028-02-28,2028-03-27,29
+hebrew,Hebrew,5788,AM,7,Nisan,ניסן,2028-03-28,2028-04-26,30
+hebrew,Hebrew,5788,AM,8,Iyar,אייר,2028-04-27,2028-05-25,29
+hebrew,Hebrew,5788,AM,9,Sivan,סיוון,2028-05-26,2028-06-24,30
+hebrew,Hebrew,5788,AM,10,Tamuz,תמוז,2028-06-25,2028-07-23,29
+hebrew,Hebrew,5788,AM,11,Av,אב,2028-07-24,2028-08-22,30
+hebrew,Hebrew,5788,AM,12,Elul,אלול,2028-08-23,2028-09-20,29
+hebrew,Hebrew,5789,AM,1,Tishri,תשרי,2028-09-21,2028-10-20,30
+hebrew,Hebrew,5789,AM,2,Heshvan,חשוון,2028-10-21,2028-11-18,29
+hebrew,Hebrew,5789,AM,3,Kislev,כסלו,2028-11-19,2028-12-18,30
+hebrew,Hebrew,5789,AM,4,Tevet,טבת,2028-12-19,2029-01-16,29
+hebrew,Hebrew,5789,AM,5,Shevat,שבט,2029-01-17,2029-02-15,30
+hebrew,Hebrew,5789,AM,6,Adar,אדר,2029-02-16,2029-03-16,29
+hebrew,Hebrew,5789,AM,7,Nisan,ניסן,2029-03-17,2029-04-15,30
+hebrew,Hebrew,5789,AM,8,Iyar,אייר,2029-04-16,2029-05-14,29
+hebrew,Hebrew,5789,AM,9,Sivan,סיוון,2029-05-15,2029-06-13,30
+hebrew,Hebrew,5789,AM,10,Tamuz,תמוז,2029-06-14,2029-07-12,29
+hebrew,Hebrew,5789,AM,11,Av,אב,2029-07-13,2029-08-11,30
+hebrew,Hebrew,5789,AM,12,Elul,אלול,2029-08-12,2029-09-09,29
+hebrew,Hebrew,5790,AM,1,Tishri,תשרי,2029-09-10,2029-10-09,30
+hebrew,Hebrew,5790,AM,2,Heshvan,חשוון,2029-10-10,2029-11-07,29
+hebrew,Hebrew,5790,AM,3,Kislev,כסלו,2029-11-08,2029-12-06,29
+hebrew,Hebrew,5790,AM,4,Tevet,טבת,2029-12-07,2030-01-04,29
+hebrew,Hebrew,5790,AM,5,Shevat,שבט,2030-01-05,2030-02-03,30
+hebrew,Hebrew,5790,AM,6,Adar I,אדר א׳,2030-02-04,2030-03-05,30
+hebrew,Hebrew,5790,AM,7,Adar II,אדר ב׳,2030-03-06,2030-04-03,29
+hebrew,Hebrew,5790,AM,8,Nisan,ניסן,2030-04-04,2030-05-03,30
+hebrew,Hebrew,5790,AM,9,Iyar,אייר,2030-05-04,2030-06-01,29
+hebrew,Hebrew,5790,AM,10,Sivan,סיוון,2030-06-02,2030-07-01,30
+hebrew,Hebrew,5790,AM,11,Tamuz,תמוז,2030-07-02,2030-07-30,29
+hebrew,Hebrew,5790,AM,12,Av,אב,2030-07-31,2030-08-29,30
+hebrew,Hebrew,5790,AM,13,Elul,אלול,2030-08-30,2030-09-27,29
+hebrew,Hebrew,5791,AM,1,Tishri,תשרי,2030-09-28,2030-10-27,30
+hebrew,Hebrew,5791,AM,2,Heshvan,חשוון,2030-10-28,2030-11-26,30
+hebrew,Hebrew,5791,AM,3,Kislev,כסלו,2030-11-27,2030-12-26,30
+hebrew,Hebrew,5791,AM,4,Tevet,טבת,2030-12-27,2031-01-24,29
+persian,Persian (Solar Hijri),1404,SH,11,Bahman,بهمن,2026-01-21,2026-02-19,30
+persian,Persian (Solar Hijri),1404,SH,12,Esfand,اسفند,2026-02-20,2026-03-20,29
+persian,Persian (Solar Hijri),1405,SH,1,Farvardin,فروردین,2026-03-21,2026-04-20,31
+persian,Persian (Solar Hijri),1405,SH,2,Ordibehesht,اردیبهشت,2026-04-21,2026-05-21,31
+persian,Persian (Solar Hijri),1405,SH,3,Khordad,خرداد,2026-05-22,2026-06-21,31
+persian,Persian (Solar Hijri),1405,SH,4,Tir,تیر,2026-06-22,2026-07-22,31
+persian,Persian (Solar Hijri),1405,SH,5,Mordad,مرداد,2026-07-23,2026-08-22,31
+persian,Persian (Solar Hijri),1405,SH,6,Shahrivar,شهریور,2026-08-23,2026-09-22,31
+persian,Persian (Solar Hijri),1405,SH,7,Mehr,مهر,2026-09-23,2026-10-22,30
+persian,Persian (Solar Hijri),1405,SH,8,Aban,آبان,2026-10-23,2026-11-21,30
+persian,Persian (Solar Hijri),1405,SH,9,Azar,آذر,2026-11-22,2026-12-21,30
+persian,Persian (Solar Hijri),1405,SH,10,Dey,دی,2026-12-22,2027-01-20,30
+persian,Persian (Solar Hijri),1405,SH,11,Bahman,بهمن,2027-01-21,2027-02-19,30
+persian,Persian (Solar Hijri),1405,SH,12,Esfand,اسفند,2027-02-20,2027-03-20,29
+persian,Persian (Solar Hijri),1406,SH,1,Farvardin,فروردین,2027-03-21,2027-04-20,31
+persian,Persian (Solar Hijri),1406,SH,2,Ordibehesht,اردیبهشت,2027-04-21,2027-05-21,31
+persian,Persian (Solar Hijri),1406,SH,3,Khordad,خرداد,2027-05-22,2027-06-21,31
+persian,Persian (Solar Hijri),1406,SH,4,Tir,تیر,2027-06-22,2027-07-22,31
+persian,Persian (Solar Hijri),1406,SH,5,Mordad,مرداد,2027-07-23,2027-08-22,31
+persian,Persian (Solar Hijri),1406,SH,6,Shahrivar,شهریور,2027-08-23,2027-09-22,31
+persian,Persian (Solar Hijri),1406,SH,7,Mehr,مهر,2027-09-23,2027-10-22,30
+persian,Persian (Solar Hijri),1406,SH,8,Aban,آبان,2027-10-23,2027-11-21,30
+persian,Persian (Solar Hijri),1406,SH,9,Azar,آذر,2027-11-22,2027-12-21,30
+persian,Persian (Solar Hijri),1406,SH,10,Dey,دی,2027-12-22,2028-01-20,30
+persian,Persian (Solar Hijri),1406,SH,11,Bahman,بهمن,2028-01-21,2028-02-19,30
+persian,Persian (Solar Hijri),1406,SH,12,Esfand,اسفند,2028-02-20,2028-03-19,29
+persian,Persian (Solar Hijri),1407,SH,1,Farvardin,فروردین,2028-03-20,2028-04-19,31
+persian,Persian (Solar Hijri),1407,SH,2,Ordibehesht,اردیبهشت,2028-04-20,2028-05-20,31
+persian,Persian (Solar Hijri),1407,SH,3,Khordad,خرداد,2028-05-21,2028-06-20,31
+persian,Persian (Solar Hijri),1407,SH,4,Tir,تیر,2028-06-21,2028-07-21,31
+persian,Persian (Solar Hijri),1407,SH,5,Mordad,مرداد,2028-07-22,2028-08-21,31
+persian,Persian (Solar Hijri),1407,SH,6,Shahrivar,شهریور,2028-08-22,2028-09-21,31
+persian,Persian (Solar Hijri),1407,SH,7,Mehr,مهر,2028-09-22,2028-10-21,30
+persian,Persian (Solar Hijri),1407,SH,8,Aban,آبان,2028-10-22,2028-11-20,30
+persian,Persian (Solar Hijri),1407,SH,9,Azar,آذر,2028-11-21,2028-12-20,30
+persian,Persian (Solar Hijri),1407,SH,10,Dey,دی,2028-12-21,2029-01-19,30
+persian,Persian (Solar Hijri),1407,SH,11,Bahman,بهمن,2029-01-20,2029-02-18,30
+persian,Persian (Solar Hijri),1407,SH,12,Esfand,اسفند,2029-02-19,2029-03-19,29
+persian,Persian (Solar Hijri),1408,SH,1,Farvardin,فروردین,2029-03-20,2029-04-19,31
+persian,Persian (Solar Hijri),1408,SH,2,Ordibehesht,اردیبهشت,2029-04-20,2029-05-20,31
+persian,Persian (Solar Hijri),1408,SH,3,Khordad,خرداد,2029-05-21,2029-06-20,31
+persian,Persian (Solar Hijri),1408,SH,4,Tir,تیر,2029-06-21,2029-07-21,31
+persian,Persian (Solar Hijri),1408,SH,5,Mordad,مرداد,2029-07-22,2029-08-21,31
+persian,Persian (Solar Hijri),1408,SH,6,Shahrivar,شهریور,2029-08-22,2029-09-21,31
+persian,Persian (Solar Hijri),1408,SH,7,Mehr,مهر,2029-09-22,2029-10-21,30
+persian,Persian (Solar Hijri),1408,SH,8,Aban,آبان,2029-10-22,2029-11-20,30
+persian,Persian (Solar Hijri),1408,SH,9,Azar,آذر,2029-11-21,2029-12-20,30
+persian,Persian (Solar Hijri),1408,SH,10,Dey,دی,2029-12-21,2030-01-19,30
+persian,Persian (Solar Hijri),1408,SH,11,Bahman,بهمن,2030-01-20,2030-02-18,30
+persian,Persian (Solar Hijri),1408,SH,12,Esfand,اسفند,2030-02-19,2030-03-20,30
+persian,Persian (Solar Hijri),1409,SH,1,Farvardin,فروردین,2030-03-21,2030-04-20,31
+persian,Persian (Solar Hijri),1409,SH,2,Ordibehesht,اردیبهشت,2030-04-21,2030-05-21,31
+persian,Persian (Solar Hijri),1409,SH,3,Khordad,خرداد,2030-05-22,2030-06-21,31
+persian,Persian (Solar Hijri),1409,SH,4,Tir,تیر,2030-06-22,2030-07-22,31
+persian,Persian (Solar Hijri),1409,SH,5,Mordad,مرداد,2030-07-23,2030-08-22,31
+persian,Persian (Solar Hijri),1409,SH,6,Shahrivar,شهریور,2030-08-23,2030-09-22,31
+persian,Persian (Solar Hijri),1409,SH,7,Mehr,مهر,2030-09-23,2030-10-22,30
+persian,Persian (Solar Hijri),1409,SH,8,Aban,آبان,2030-10-23,2030-11-21,30
+persian,Persian (Solar Hijri),1409,SH,9,Azar,آذر,2030-11-22,2030-12-21,30
+persian,Persian (Solar Hijri),1409,SH,10,Dey,دی,2030-12-22,2031-01-20,30
+indian,Indian national (Saka),1947,Saka,11,Magha,माघ,2026-01-21,2026-02-19,30
+indian,Indian national (Saka),1947,Saka,12,Phalguna,फाल्गुन,2026-02-20,2026-03-21,30
+indian,Indian national (Saka),1948,Saka,1,Chaitra,चैत्र,2026-03-22,2026-04-20,30
+indian,Indian national (Saka),1948,Saka,2,Vaisakha,वैशाख,2026-04-21,2026-05-21,31
+indian,Indian national (Saka),1948,Saka,3,Jyaistha,ज्येष्ठ,2026-05-22,2026-06-21,31
+indian,Indian national (Saka),1948,Saka,4,Asadha,आषाढ़,2026-06-22,2026-07-22,31
+indian,Indian national (Saka),1948,Saka,5,Sravana,श्रावण,2026-07-23,2026-08-22,31
+indian,Indian national (Saka),1948,Saka,6,Bhadra,भाद्रपद,2026-08-23,2026-09-22,31
+indian,Indian national (Saka),1948,Saka,7,Asvina,अश्विन,2026-09-23,2026-10-22,30
+indian,Indian national (Saka),1948,Saka,8,Kartika,कार्तिक,2026-10-23,2026-11-21,30
+indian,Indian national (Saka),1948,Saka,9,Agrahayana,अग्रहायण,2026-11-22,2026-12-21,30
+indian,Indian national (Saka),1948,Saka,10,Pausa,पौष,2026-12-22,2027-01-20,30
+indian,Indian national (Saka),1948,Saka,11,Magha,माघ,2027-01-21,2027-02-19,30
+indian,Indian national (Saka),1948,Saka,12,Phalguna,फाल्गुन,2027-02-20,2027-03-21,30
+indian,Indian national (Saka),1949,Saka,1,Chaitra,चैत्र,2027-03-22,2027-04-20,30
+indian,Indian national (Saka),1949,Saka,2,Vaisakha,वैशाख,2027-04-21,2027-05-21,31
+indian,Indian national (Saka),1949,Saka,3,Jyaistha,ज्येष्ठ,2027-05-22,2027-06-21,31
+indian,Indian national (Saka),1949,Saka,4,Asadha,आषाढ़,2027-06-22,2027-07-22,31
+indian,Indian national (Saka),1949,Saka,5,Sravana,श्रावण,2027-07-23,2027-08-22,31
+indian,Indian national (Saka),1949,Saka,6,Bhadra,भाद्रपद,2027-08-23,2027-09-22,31
+indian,Indian national (Saka),1949,Saka,7,Asvina,अश्विन,2027-09-23,2027-10-22,30
+indian,Indian national (Saka),1949,Saka,8,Kartika,कार्तिक,2027-10-23,2027-11-21,30
+indian,Indian national (Saka),1949,Saka,9,Agrahayana,अग्रहायण,2027-11-22,2027-12-21,30
+indian,Indian national (Saka),1949,Saka,10,Pausa,पौष,2027-12-22,2028-01-20,30
+indian,Indian national (Saka),1949,Saka,11,Magha,माघ,2028-01-21,2028-02-19,30
+indian,Indian national (Saka),1949,Saka,12,Phalguna,फाल्गुन,2028-02-20,2028-03-20,30
+indian,Indian national (Saka),1950,Saka,1,Chaitra,चैत्र,2028-03-21,2028-04-20,31
+indian,Indian national (Saka),1950,Saka,2,Vaisakha,वैशाख,2028-04-21,2028-05-21,31
+indian,Indian national (Saka),1950,Saka,3,Jyaistha,ज्येष्ठ,2028-05-22,2028-06-21,31
+indian,Indian national (Saka),1950,Saka,4,Asadha,आषाढ़,2028-06-22,2028-07-22,31
+indian,Indian national (Saka),1950,Saka,5,Sravana,श्रावण,2028-07-23,2028-08-22,31
+indian,Indian national (Saka),1950,Saka,6,Bhadra,भाद्रपद,2028-08-23,2028-09-22,31
+indian,Indian national (Saka),1950,Saka,7,Asvina,अश्विन,2028-09-23,2028-10-22,30
+indian,Indian national (Saka),1950,Saka,8,Kartika,कार्तिक,2028-10-23,2028-11-21,30
+indian,Indian national (Saka),1950,Saka,9,Agrahayana,अग्रहायण,2028-11-22,2028-12-21,30
+indian,Indian national (Saka),1950,Saka,10,Pausa,पौष,2028-12-22,2029-01-20,30
+indian,Indian national (Saka),1950,Saka,11,Magha,माघ,2029-01-21,2029-02-19,30
+indian,Indian national (Saka),1950,Saka,12,Phalguna,फाल्गुन,2029-02-20,2029-03-21,30
+indian,Indian national (Saka),1951,Saka,1,Chaitra,चैत्र,2029-03-22,2029-04-20,30
+indian,Indian national (Saka),1951,Saka,2,Vaisakha,वैशाख,2029-04-21,2029-05-21,31
+indian,Indian national (Saka),1951,Saka,3,Jyaistha,ज्येष्ठ,2029-05-22,2029-06-21,31
+indian,Indian national (Saka),1951,Saka,4,Asadha,आषाढ़,2029-06-22,2029-07-22,31
+indian,Indian national (Saka),1951,Saka,5,Sravana,श्रावण,2029-07-23,2029-08-22,31
+indian,Indian national (Saka),1951,Saka,6,Bhadra,भाद्रपद,2029-08-23,2029-09-22,31
+indian,Indian national (Saka),1951,Saka,7,Asvina,अश्विन,2029-09-23,2029-10-22,30
+indian,Indian national (Saka),1951,Saka,8,Kartika,कार्तिक,2029-10-23,2029-11-21,30
+indian,Indian national (Saka),1951,Saka,9,Agrahayana,अग्रहायण,2029-11-22,2029-12-21,30
+indian,Indian national (Saka),1951,Saka,10,Pausa,पौष,2029-12-22,2030-01-20,30
+indian,Indian national (Saka),1951,Saka,11,Magha,माघ,2030-01-21,2030-02-19,30
+indian,Indian national (Saka),1951,Saka,12,Phalguna,फाल्गुन,2030-02-20,2030-03-21,30
+indian,Indian national (Saka),1952,Saka,1,Chaitra,चैत्र,2030-03-22,2030-04-20,30
+indian,Indian national (Saka),1952,Saka,2,Vaisakha,वैशाख,2030-04-21,2030-05-21,31
+indian,Indian national (Saka),1952,Saka,3,Jyaistha,ज्येष्ठ,2030-05-22,2030-06-21,31
+indian,Indian national (Saka),1952,Saka,4,Asadha,आषाढ़,2030-06-22,2030-07-22,31
+indian,Indian national (Saka),1952,Saka,5,Sravana,श्रावण,2030-07-23,2030-08-22,31
+indian,Indian national (Saka),1952,Saka,6,Bhadra,भाद्रपद,2030-08-23,2030-09-22,31
+indian,Indian national (Saka),1952,Saka,7,Asvina,अश्विन,2030-09-23,2030-10-22,30
+indian,Indian national (Saka),1952,Saka,8,Kartika,कार्तिक,2030-10-23,2030-11-21,30
+indian,Indian national (Saka),1952,Saka,9,Agrahayana,अग्रहायण,2030-11-22,2030-12-21,30
+indian,Indian national (Saka),1952,Saka,10,Pausa,पौष,2030-12-22,2031-01-20,30
+nepali,Nepali (Bikram Sambat),2082,BS,10,Magh,माघ,2026-01-15,2026-02-12,29
+nepali,Nepali (Bikram Sambat),2082,BS,11,Falgun,फाल्गुण,2026-02-13,2026-03-14,30
+nepali,Nepali (Bikram Sambat),2082,BS,12,Chaitra,चैत्र,2026-03-15,2026-04-13,30
+nepali,Nepali (Bikram Sambat),2083,BS,1,Baisakh,बैशाख,2026-04-14,2026-05-14,31
+nepali,Nepali (Bikram Sambat),2083,BS,2,Jestha,जेठ,2026-05-15,2026-06-14,31
+nepali,Nepali (Bikram Sambat),2083,BS,3,Asar,असार,2026-06-15,2026-07-16,32
+nepali,Nepali (Bikram Sambat),2083,BS,4,Shrawan,श्रावण,2026-07-17,2026-08-16,31
+nepali,Nepali (Bikram Sambat),2083,BS,5,Bhadra,भाद्र,2026-08-17,2026-09-16,31
+nepali,Nepali (Bikram Sambat),2083,BS,6,Aswin,आश्विन,2026-09-17,2026-10-17,31
+nepali,Nepali (Bikram Sambat),2083,BS,7,Kartik,कार्तिक,2026-10-18,2026-11-16,30
+nepali,Nepali (Bikram Sambat),2083,BS,8,Mangsir,मंसिर,2026-11-17,2026-12-15,29
+nepali,Nepali (Bikram Sambat),2083,BS,9,Poush,पौष,2026-12-16,2027-01-14,30
+nepali,Nepali (Bikram Sambat),2083,BS,10,Magh,माघ,2027-01-15,2027-02-12,29
+nepali,Nepali (Bikram Sambat),2083,BS,11,Falgun,फाल्गुण,2027-02-13,2027-03-14,30
+nepali,Nepali (Bikram Sambat),2083,BS,12,Chaitra,चैत्र,2027-03-15,2027-04-13,30
+nepali,Nepali (Bikram Sambat),2084,BS,1,Baisakh,बैशाख,2027-04-14,2027-05-14,31
+nepali,Nepali (Bikram Sambat),2084,BS,2,Jestha,जेठ,2027-05-15,2027-06-15,32
+nepali,Nepali (Bikram Sambat),2084,BS,3,Asar,असार,2027-06-16,2027-07-16,31
+nepali,Nepali (Bikram Sambat),2084,BS,4,Shrawan,श्रावण,2027-07-17,2027-08-17,32
+nepali,Nepali (Bikram Sambat),2084,BS,5,Bhadra,भाद्र,2027-08-18,2027-09-17,31
+nepali,Nepali (Bikram Sambat),2084,BS,6,Aswin,आश्विन,2027-09-18,2027-10-17,30
+nepali,Nepali (Bikram Sambat),2084,BS,7,Kartik,कार्तिक,2027-10-18,2027-11-16,30
+nepali,Nepali (Bikram Sambat),2084,BS,8,Mangsir,मंसिर,2027-11-17,2027-12-16,30
+nepali,Nepali (Bikram Sambat),2084,BS,9,Poush,पौष,2027-12-17,2028-01-14,29
+nepali,Nepali (Bikram Sambat),2084,BS,10,Magh,माघ,2028-01-15,2028-02-12,29
+nepali,Nepali (Bikram Sambat),2084,BS,11,Falgun,फाल्गुण,2028-02-13,2028-03-13,30
+nepali,Nepali (Bikram Sambat),2084,BS,12,Chaitra,चैत्र,2028-03-14,2028-04-13,31
+nepali,Nepali (Bikram Sambat),2085,BS,1,Baisakh,बैशाख,2028-04-14,2028-05-13,30
+nepali,Nepali (Bikram Sambat),2085,BS,2,Jestha,जेठ,2028-05-14,2028-06-14,32
+nepali,Nepali (Bikram Sambat),2085,BS,3,Asar,असार,2028-06-15,2028-07-15,31
+nepali,Nepali (Bikram Sambat),2085,BS,4,Shrawan,श्रावण,2028-07-16,2028-08-16,32
+nepali,Nepali (Bikram Sambat),2085,BS,5,Bhadra,भाद्र,2028-08-17,2028-09-16,31
+nepali,Nepali (Bikram Sambat),2085,BS,6,Aswin,आश्विन,2028-09-17,2028-10-16,30
+nepali,Nepali (Bikram Sambat),2085,BS,7,Kartik,कार्तिक,2028-10-17,2028-11-15,30
+nepali,Nepali (Bikram Sambat),2085,BS,8,Mangsir,मंसिर,2028-11-16,2028-12-15,30
+nepali,Nepali (Bikram Sambat),2085,BS,9,Poush,पौष,2028-12-16,2029-01-13,29
+nepali,Nepali (Bikram Sambat),2085,BS,10,Magh,माघ,2029-01-14,2029-02-12,30
+nepali,Nepali (Bikram Sambat),2085,BS,11,Falgun,फाल्गुण,2029-02-13,2029-03-13,29
+nepali,Nepali (Bikram Sambat),2085,BS,12,Chaitra,चैत्र,2029-03-14,2029-04-13,31
+nepali,Nepali (Bikram Sambat),2086,BS,1,Baisakh,बैशाख,2029-04-14,2029-05-14,31
+nepali,Nepali (Bikram Sambat),2086,BS,2,Jestha,जेठ,2029-05-15,2029-06-14,31
+nepali,Nepali (Bikram Sambat),2086,BS,3,Asar,असार,2029-06-15,2029-07-16,32
+nepali,Nepali (Bikram Sambat),2086,BS,4,Shrawan,श्रावण,2029-07-17,2029-08-16,31
+nepali,Nepali (Bikram Sambat),2086,BS,5,Bhadra,भाद्र,2029-08-17,2029-09-16,31
+nepali,Nepali (Bikram Sambat),2086,BS,6,Aswin,आश्विन,2029-09-17,2029-10-17,31
+nepali,Nepali (Bikram Sambat),2086,BS,7,Kartik,कार्तिक,2029-10-18,2029-11-16,30
+nepali,Nepali (Bikram Sambat),2086,BS,8,Mangsir,मंसिर,2029-11-17,2029-12-15,29
+nepali,Nepali (Bikram Sambat),2086,BS,9,Poush,पौष,2029-12-16,2030-01-14,30
+nepali,Nepali (Bikram Sambat),2086,BS,10,Magh,माघ,2030-01-15,2030-02-12,29
+nepali,Nepali (Bikram Sambat),2086,BS,11,Falgun,फाल्गुण,2030-02-13,2030-03-14,30
+nepali,Nepali (Bikram Sambat),2086,BS,12,Chaitra,चैत्र,2030-03-15,2030-04-13,30
+nepali,Nepali (Bikram Sambat),2087,BS,1,Baisakh,बैशाख,2030-04-14,2030-05-14,31
+nepali,Nepali (Bikram Sambat),2087,BS,2,Jestha,जेठ,2030-05-15,2030-06-14,31
+nepali,Nepali (Bikram Sambat),2087,BS,3,Asar,असार,2030-06-15,2030-07-16,32
+nepali,Nepali (Bikram Sambat),2087,BS,4,Shrawan,श्रावण,2030-07-17,2030-08-16,31
+nepali,Nepali (Bikram Sambat),2087,BS,5,Bhadra,भाद्र,2030-08-17,2030-09-16,31
+nepali,Nepali (Bikram Sambat),2087,BS,6,Aswin,आश्विन,2030-09-17,2030-10-17,31
+nepali,Nepali (Bikram Sambat),2087,BS,7,Kartik,कार्तिक,2030-10-18,2030-11-16,30
+nepali,Nepali (Bikram Sambat),2087,BS,8,Mangsir,मंसिर,2030-11-17,2030-12-16,30
+nepali,Nepali (Bikram Sambat),2087,BS,9,Poush,पौष,2030-12-17,2031-01-14,29

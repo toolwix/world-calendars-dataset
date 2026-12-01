@@ -1,0 +1,87 @@
+calendar,calendar_name,event,calendar_date,gregorian_date,weekday,note
+islamic-umalqura,Hijri (Umm al-Qura),First day of Ramadan,1 Ramadan 1447 AH,2026-02-18,Wednesday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+hebrew,Hebrew,Purim,14 Adar 5786 AM,2026-03-03,Tuesday,Begins at sunset the evening before. In a leap year Purim is in Adar II.
+islamic-umalqura,Hijri (Umm al-Qura),Eid al-Fitr,1 Shawwal 1447 AH,2026-03-20,Friday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+persian,Persian (Solar Hijri),Nowruz (Persian New Year),1 Farvardin 1405 SH,2026-03-21,Saturday,
+indian,Indian national (Saka),Indian national (Saka) New Year,1 Chaitra 1948 Saka,2026-03-22,Sunday,
+hebrew,Hebrew,Passover (first day),15 Nisan 5786 AM,2026-04-02,Thursday,Begins at sunset the evening before.
+persian,Persian (Solar Hijri),Sizdah Bedar,13 Farvardin 1405 SH,2026-04-02,Thursday,
+nepali,Nepali (Bikram Sambat),Nepali New Year (Nava Barsha),1 Baisakh 2083 BS,2026-04-14,Tuesday,Bikram Sambat dates from the nepali-date-converter table; not yet checked against an official Nepali calendar.
+hebrew,Hebrew,Shavuot,6 Sivan 5786 AM,2026-05-22,Friday,Begins at sunset the evening before.
+islamic-umalqura,Hijri (Umm al-Qura),Day of Arafah,9 Dhuʻl-Hijjah 1447 AH,2026-05-26,Tuesday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Eid al-Adha,10 Dhuʻl-Hijjah 1447 AH,2026-05-27,Wednesday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Islamic New Year,1 Muharram 1448 AH,2026-06-16,Tuesday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Ashura,10 Muharram 1448 AH,2026-06-25,Thursday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+hebrew,Hebrew,Rosh Hashanah,1 Tishri 5787 AM,2026-09-12,Saturday,Begins at sunset the evening before.
+hebrew,Hebrew,Yom Kippur,10 Tishri 5787 AM,2026-09-21,Monday,Begins at sunset the evening before.
+hebrew,Hebrew,Sukkot,15 Tishri 5787 AM,2026-09-26,Saturday,Begins at sunset the evening before.
+hebrew,Hebrew,Hanukkah (first day),25 Kislev 5787 AM,2026-12-05,Saturday,Begins at sunset the evening before.
+islamic-umalqura,Hijri (Umm al-Qura),First day of Ramadan,1 Ramadan 1448 AH,2027-02-08,Monday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Eid al-Fitr,1 Shawwal 1448 AH,2027-03-09,Tuesday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+persian,Persian (Solar Hijri),Nowruz (Persian New Year),1 Farvardin 1406 SH,2027-03-21,Sunday,
+indian,Indian national (Saka),Indian national (Saka) New Year,1 Chaitra 1949 Saka,2027-03-22,Monday,
+hebrew,Hebrew,Purim,14 Adar II 5787 AM,2027-03-23,Tuesday,Begins at sunset the evening before. In a leap year Purim is in Adar II.
+persian,Persian (Solar Hijri),Sizdah Bedar,13 Farvardin 1406 SH,2027-04-02,Friday,
+nepali,Nepali (Bikram Sambat),Nepali New Year (Nava Barsha),1 Baisakh 2084 BS,2027-04-14,Wednesday,Bikram Sambat dates from the nepali-date-converter table; not yet checked against an official Nepali calendar.
+hebrew,Hebrew,Passover (first day),15 Nisan 5787 AM,2027-04-22,Thursday,Begins at sunset the evening before.
+islamic-umalqura,Hijri (Umm al-Qura),Day of Arafah,9 Dhuʻl-Hijjah 1448 AH,2027-05-15,Saturday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Eid al-Adha,10 Dhuʻl-Hijjah 1448 AH,2027-05-16,Sunday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Islamic New Year,1 Muharram 1449 AH,2027-06-06,Sunday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+hebrew,Hebrew,Shavuot,6 Sivan 5787 AM,2027-06-11,Friday,Begins at sunset the evening before.
+islamic-umalqura,Hijri (Umm al-Qura),Ashura,10 Muharram 1449 AH,2027-06-15,Tuesday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+hebrew,Hebrew,Rosh Hashanah,1 Tishri 5788 AM,2027-10-02,Saturday,Begins at sunset the evening before.
+hebrew,Hebrew,Yom Kippur,10 Tishri 5788 AM,2027-10-11,Monday,Begins at sunset the evening before.
+hebrew,Hebrew,Sukkot,15 Tishri 5788 AM,2027-10-16,Saturday,Begins at sunset the evening before.
+hebrew,Hebrew,Hanukkah (first day),25 Kislev 5788 AM,2027-12-25,Saturday,Begins at sunset the evening before.
+islamic-umalqura,Hijri (Umm al-Qura),First day of Ramadan,1 Ramadan 1449 AH,2028-01-28,Friday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Eid al-Fitr,1 Shawwal 1449 AH,2028-02-26,Saturday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+hebrew,Hebrew,Purim,14 Adar 5788 AM,2028-03-12,Sunday,Begins at sunset the evening before. In a leap year Purim is in Adar II.
+persian,Persian (Solar Hijri),Nowruz (Persian New Year),1 Farvardin 1407 SH,2028-03-20,Monday,
+indian,Indian national (Saka),Indian national (Saka) New Year,1 Chaitra 1950 Saka,2028-03-21,Tuesday,
+persian,Persian (Solar Hijri),Sizdah Bedar,13 Farvardin 1407 SH,2028-04-01,Saturday,
+hebrew,Hebrew,Passover (first day),15 Nisan 5788 AM,2028-04-11,Tuesday,Begins at sunset the evening before.
+nepali,Nepali (Bikram Sambat),Nepali New Year (Nava Barsha),1 Baisakh 2085 BS,2028-04-14,Friday,Bikram Sambat dates from the nepali-date-converter table; not yet checked against an official Nepali calendar.
+islamic-umalqura,Hijri (Umm al-Qura),Day of Arafah,9 Dhuʻl-Hijjah 1449 AH,2028-05-04,Thursday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Eid al-Adha,10 Dhuʻl-Hijjah 1449 AH,2028-05-05,Friday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Islamic New Year,1 Muharram 1450 AH,2028-05-25,Thursday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+hebrew,Hebrew,Shavuot,6 Sivan 5788 AM,2028-05-31,Wednesday,Begins at sunset the evening before.
+islamic-umalqura,Hijri (Umm al-Qura),Ashura,10 Muharram 1450 AH,2028-06-03,Saturday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+hebrew,Hebrew,Rosh Hashanah,1 Tishri 5789 AM,2028-09-21,Thursday,Begins at sunset the evening before.
+hebrew,Hebrew,Yom Kippur,10 Tishri 5789 AM,2028-09-30,Saturday,Begins at sunset the evening before.
+hebrew,Hebrew,Sukkot,15 Tishri 5789 AM,2028-10-05,Thursday,Begins at sunset the evening before.
+hebrew,Hebrew,Hanukkah (first day),25 Kislev 5789 AM,2028-12-13,Wednesday,Begins at sunset the evening before.
+islamic-umalqura,Hijri (Umm al-Qura),First day of Ramadan,1 Ramadan 1450 AH,2029-01-16,Tuesday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Eid al-Fitr,1 Shawwal 1450 AH,2029-02-14,Wednesday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+hebrew,Hebrew,Purim,14 Adar 5789 AM,2029-03-01,Thursday,Begins at sunset the evening before. In a leap year Purim is in Adar II.
+persian,Persian (Solar Hijri),Nowruz (Persian New Year),1 Farvardin 1408 SH,2029-03-20,Tuesday,
+indian,Indian national (Saka),Indian national (Saka) New Year,1 Chaitra 1951 Saka,2029-03-22,Thursday,
+hebrew,Hebrew,Passover (first day),15 Nisan 5789 AM,2029-03-31,Saturday,Begins at sunset the evening before.
+persian,Persian (Solar Hijri),Sizdah Bedar,13 Farvardin 1408 SH,2029-04-01,Sunday,
+nepali,Nepali (Bikram Sambat),Nepali New Year (Nava Barsha),1 Baisakh 2086 BS,2029-04-14,Saturday,Bikram Sambat dates from the nepali-date-converter table; not yet checked against an official Nepali calendar.
+islamic-umalqura,Hijri (Umm al-Qura),Day of Arafah,9 Dhuʻl-Hijjah 1450 AH,2029-04-23,Monday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Eid al-Adha,10 Dhuʻl-Hijjah 1450 AH,2029-04-24,Tuesday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Islamic New Year,1 Muharram 1451 AH,2029-05-14,Monday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+hebrew,Hebrew,Shavuot,6 Sivan 5789 AM,2029-05-20,Sunday,Begins at sunset the evening before.
+islamic-umalqura,Hijri (Umm al-Qura),Ashura,10 Muharram 1451 AH,2029-05-23,Wednesday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+hebrew,Hebrew,Rosh Hashanah,1 Tishri 5790 AM,2029-09-10,Monday,Begins at sunset the evening before.
+hebrew,Hebrew,Yom Kippur,10 Tishri 5790 AM,2029-09-19,Wednesday,Begins at sunset the evening before.
+hebrew,Hebrew,Sukkot,15 Tishri 5790 AM,2029-09-24,Monday,Begins at sunset the evening before.
+hebrew,Hebrew,Hanukkah (first day),25 Kislev 5790 AM,2029-12-02,Sunday,Begins at sunset the evening before.
+islamic-umalqura,Hijri (Umm al-Qura),First day of Ramadan,1 Ramadan 1451 AH,2030-01-05,Saturday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Eid al-Fitr,1 Shawwal 1451 AH,2030-02-04,Monday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+hebrew,Hebrew,Purim,14 Adar II 5790 AM,2030-03-19,Tuesday,Begins at sunset the evening before. In a leap year Purim is in Adar II.
+persian,Persian (Solar Hijri),Nowruz (Persian New Year),1 Farvardin 1409 SH,2030-03-21,Thursday,
+indian,Indian national (Saka),Indian national (Saka) New Year,1 Chaitra 1952 Saka,2030-03-22,Friday,
+persian,Persian (Solar Hijri),Sizdah Bedar,13 Farvardin 1409 SH,2030-04-02,Tuesday,
+islamic-umalqura,Hijri (Umm al-Qura),Day of Arafah,9 Dhuʻl-Hijjah 1451 AH,2030-04-12,Friday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Eid al-Adha,10 Dhuʻl-Hijjah 1451 AH,2030-04-13,Saturday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+nepali,Nepali (Bikram Sambat),Nepali New Year (Nava Barsha),1 Baisakh 2087 BS,2030-04-14,Sunday,Bikram Sambat dates from the nepali-date-converter table; not yet checked against an official Nepali calendar.
+hebrew,Hebrew,Passover (first day),15 Nisan 5790 AM,2030-04-18,Thursday,Begins at sunset the evening before.
+islamic-umalqura,Hijri (Umm al-Qura),Islamic New Year,1 Muharram 1452 AH,2030-05-04,Saturday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+islamic-umalqura,Hijri (Umm al-Qura),Ashura,10 Muharram 1452 AH,2030-05-13,Monday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+hebrew,Hebrew,Shavuot,6 Sivan 5790 AM,2030-06-07,Friday,Begins at sunset the evening before.
+hebrew,Hebrew,Rosh Hashanah,1 Tishri 5791 AM,2030-09-28,Saturday,Begins at sunset the evening before.
+hebrew,Hebrew,Yom Kippur,10 Tishri 5791 AM,2030-10-07,Monday,Begins at sunset the evening before.
+hebrew,Hebrew,Sukkot,15 Tishri 5791 AM,2030-10-12,Saturday,Begins at sunset the evening before.
+hebrew,Hebrew,Hanukkah (first day),25 Kislev 5791 AM,2030-12-21,Saturday,Begins at sunset the evening before.
+islamic-umalqura,Hijri (Umm al-Qura),First day of Ramadan,1 Ramadan 1452 AH,2030-12-26,Thursday,"Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."

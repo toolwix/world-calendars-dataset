@@ -1,0 +1,4599 @@
+{
+  "source": "https://toolwix.com/date-converter/",
+  "license": "CC-BY-4.0",
+  "icu": "78.2",
+  "cldr": "48.0",
+  "node": "v24.14.1",
+  "years": [
+    2026,
+    2030
+  ],
+  "calendars": [
+    {
+      "id": "islamic-umalqura",
+      "name": "Hijri (Umm al-Qura)"
+    },
+    {
+      "id": "islamic-civil",
+      "name": "Hijri (civil, tabular)"
+    },
+    {
+      "id": "islamic",
+      "name": "Hijri (astronomical)"
+    },
+    {
+      "id": "hebrew",
+      "name": "Hebrew"
+    },
+    {
+      "id": "persian",
+      "name": "Persian (Solar Hijri)"
+    },
+    {
+      "id": "indian",
+      "name": "Indian national (Saka)"
+    },
+    {
+      "id": "nepali",
+      "name": "Nepali (Bikram Sambat)"
+    }
+  ],
+  "months": {
+    "islamic-umalqura": [
+      {
+        "year": 1447,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2026-01-20",
+        "end": "2026-02-17",
+        "days": 29
+      },
+      {
+        "year": 1447,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2026-02-18",
+        "end": "2026-03-19",
+        "days": 30
+      },
+      {
+        "year": 1447,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2026-03-20",
+        "end": "2026-04-17",
+        "days": 29
+      },
+      {
+        "year": 1447,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2026-04-18",
+        "end": "2026-05-17",
+        "days": 30
+      },
+      {
+        "year": 1447,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2026-05-18",
+        "end": "2026-06-15",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2026-06-16",
+        "end": "2026-07-14",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2026-07-15",
+        "end": "2026-08-13",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2026-08-14",
+        "end": "2026-09-11",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2026-09-12",
+        "end": "2026-10-11",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2026-10-12",
+        "end": "2026-11-10",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2026-11-11",
+        "end": "2026-12-09",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2026-12-10",
+        "end": "2027-01-08",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2027-01-09",
+        "end": "2027-02-07",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2027-02-08",
+        "end": "2027-03-08",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2027-03-09",
+        "end": "2027-04-07",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2027-04-08",
+        "end": "2027-05-06",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2027-05-07",
+        "end": "2027-06-05",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2027-06-06",
+        "end": "2027-07-04",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2027-07-05",
+        "end": "2027-08-02",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2027-08-03",
+        "end": "2027-09-01",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2027-09-02",
+        "end": "2027-09-30",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2027-10-01",
+        "end": "2027-10-30",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2027-10-31",
+        "end": "2027-11-28",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2027-11-29",
+        "end": "2027-12-28",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2027-12-29",
+        "end": "2028-01-27",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2028-01-28",
+        "end": "2028-02-25",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2028-02-26",
+        "end": "2028-03-26",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2028-03-27",
+        "end": "2028-04-25",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2028-04-26",
+        "end": "2028-05-24",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2028-05-25",
+        "end": "2028-06-23",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2028-06-24",
+        "end": "2028-07-22",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2028-07-23",
+        "end": "2028-08-21",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2028-08-22",
+        "end": "2028-09-19",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2028-09-20",
+        "end": "2028-10-18",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2028-10-19",
+        "end": "2028-11-17",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2028-11-18",
+        "end": "2028-12-16",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2028-12-17",
+        "end": "2029-01-15",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2029-01-16",
+        "end": "2029-02-13",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2029-02-14",
+        "end": "2029-03-15",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2029-03-16",
+        "end": "2029-04-14",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2029-04-15",
+        "end": "2029-05-13",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2029-05-14",
+        "end": "2029-06-12",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2029-06-13",
+        "end": "2029-07-12",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2029-07-13",
+        "end": "2029-08-11",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2029-08-12",
+        "end": "2029-09-09",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2029-09-10",
+        "end": "2029-10-08",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2029-10-09",
+        "end": "2029-11-07",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2029-11-08",
+        "end": "2029-12-06",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2029-12-07",
+        "end": "2030-01-04",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2030-01-05",
+        "end": "2030-02-03",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2030-02-04",
+        "end": "2030-03-05",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2030-03-06",
+        "end": "2030-04-03",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2030-04-04",
+        "end": "2030-05-03",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2030-05-04",
+        "end": "2030-06-02",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2030-06-03",
+        "end": "2030-07-01",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2030-07-02",
+        "end": "2030-07-31",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2030-08-01",
+        "end": "2030-08-30",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2030-08-31",
+        "end": "2030-09-28",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2030-09-29",
+        "end": "2030-10-27",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2030-10-28",
+        "end": "2030-11-26",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2030-11-27",
+        "end": "2030-12-25",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2030-12-26",
+        "end": "2031-01-23",
+        "days": 29
+      }
+    ],
+    "islamic-civil": [
+      {
+        "year": 1447,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2026-01-20",
+        "end": "2026-02-17",
+        "days": 29
+      },
+      {
+        "year": 1447,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2026-02-18",
+        "end": "2026-03-19",
+        "days": 30
+      },
+      {
+        "year": 1447,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2026-03-20",
+        "end": "2026-04-17",
+        "days": 29
+      },
+      {
+        "year": 1447,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2026-04-18",
+        "end": "2026-05-17",
+        "days": 30
+      },
+      {
+        "year": 1447,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2026-05-18",
+        "end": "2026-06-16",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2026-06-17",
+        "end": "2026-07-16",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2026-07-17",
+        "end": "2026-08-14",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2026-08-15",
+        "end": "2026-09-13",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2026-09-14",
+        "end": "2026-10-12",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2026-10-13",
+        "end": "2026-11-11",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2026-11-12",
+        "end": "2026-12-10",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2026-12-11",
+        "end": "2027-01-09",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2027-01-10",
+        "end": "2027-02-07",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2027-02-08",
+        "end": "2027-03-09",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2027-03-10",
+        "end": "2027-04-07",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2027-04-08",
+        "end": "2027-05-07",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2027-05-08",
+        "end": "2027-06-05",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2027-06-06",
+        "end": "2027-07-05",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2027-07-06",
+        "end": "2027-08-03",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2027-08-04",
+        "end": "2027-09-02",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2027-09-03",
+        "end": "2027-10-01",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2027-10-02",
+        "end": "2027-10-31",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2027-11-01",
+        "end": "2027-11-29",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2027-11-30",
+        "end": "2027-12-29",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2027-12-30",
+        "end": "2028-01-27",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2028-01-28",
+        "end": "2028-02-26",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2028-02-27",
+        "end": "2028-03-26",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2028-03-27",
+        "end": "2028-04-25",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2028-04-26",
+        "end": "2028-05-24",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2028-05-25",
+        "end": "2028-06-23",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2028-06-24",
+        "end": "2028-07-22",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2028-07-23",
+        "end": "2028-08-21",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2028-08-22",
+        "end": "2028-09-19",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2028-09-20",
+        "end": "2028-10-19",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2028-10-20",
+        "end": "2028-11-17",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2028-11-18",
+        "end": "2028-12-17",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2028-12-18",
+        "end": "2029-01-15",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2029-01-16",
+        "end": "2029-02-14",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2029-02-15",
+        "end": "2029-03-15",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2029-03-16",
+        "end": "2029-04-14",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2029-04-15",
+        "end": "2029-05-14",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2029-05-15",
+        "end": "2029-06-13",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2029-06-14",
+        "end": "2029-07-12",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2029-07-13",
+        "end": "2029-08-11",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2029-08-12",
+        "end": "2029-09-09",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2029-09-10",
+        "end": "2029-10-09",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2029-10-10",
+        "end": "2029-11-07",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2029-11-08",
+        "end": "2029-12-07",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2029-12-08",
+        "end": "2030-01-05",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2030-01-06",
+        "end": "2030-02-04",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2030-02-05",
+        "end": "2030-03-05",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2030-03-06",
+        "end": "2030-04-04",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2030-04-05",
+        "end": "2030-05-03",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2030-05-04",
+        "end": "2030-06-02",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2030-06-03",
+        "end": "2030-07-01",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2030-07-02",
+        "end": "2030-07-31",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2030-08-01",
+        "end": "2030-08-29",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2030-08-30",
+        "end": "2030-09-28",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2030-09-29",
+        "end": "2030-10-27",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2030-10-28",
+        "end": "2030-11-26",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2030-11-27",
+        "end": "2030-12-25",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2030-12-26",
+        "end": "2031-01-24",
+        "days": 30
+      }
+    ],
+    "islamic": [
+      {
+        "year": 1447,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2026-01-19",
+        "end": "2026-02-17",
+        "days": 30
+      },
+      {
+        "year": 1447,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2026-02-18",
+        "end": "2026-03-19",
+        "days": 30
+      },
+      {
+        "year": 1447,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2026-03-20",
+        "end": "2026-04-17",
+        "days": 29
+      },
+      {
+        "year": 1447,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2026-04-18",
+        "end": "2026-05-16",
+        "days": 29
+      },
+      {
+        "year": 1447,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2026-05-17",
+        "end": "2026-06-15",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2026-06-16",
+        "end": "2026-07-14",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2026-07-15",
+        "end": "2026-08-12",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2026-08-13",
+        "end": "2026-09-11",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2026-09-12",
+        "end": "2026-10-10",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2026-10-11",
+        "end": "2026-11-09",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2026-11-10",
+        "end": "2026-12-09",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2026-12-10",
+        "end": "2027-01-07",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2027-01-08",
+        "end": "2027-02-06",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2027-02-07",
+        "end": "2027-03-08",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2027-03-09",
+        "end": "2027-04-07",
+        "days": 30
+      },
+      {
+        "year": 1448,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2027-04-08",
+        "end": "2027-05-06",
+        "days": 29
+      },
+      {
+        "year": 1448,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2027-05-07",
+        "end": "2027-06-04",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2027-06-05",
+        "end": "2027-07-04",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2027-07-05",
+        "end": "2027-08-02",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2027-08-03",
+        "end": "2027-08-31",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2027-09-01",
+        "end": "2027-09-30",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2027-10-01",
+        "end": "2027-10-29",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2027-10-30",
+        "end": "2027-11-28",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2027-11-29",
+        "end": "2027-12-27",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2027-12-28",
+        "end": "2028-01-26",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2028-01-27",
+        "end": "2028-02-25",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2028-02-26",
+        "end": "2028-03-26",
+        "days": 30
+      },
+      {
+        "year": 1449,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2028-03-27",
+        "end": "2028-04-24",
+        "days": 29
+      },
+      {
+        "year": 1449,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2028-04-25",
+        "end": "2028-05-24",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2028-05-25",
+        "end": "2028-06-22",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2028-06-23",
+        "end": "2028-07-22",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2028-07-23",
+        "end": "2028-08-20",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2028-08-21",
+        "end": "2028-09-18",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2028-09-19",
+        "end": "2028-10-18",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2028-10-19",
+        "end": "2028-11-16",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2028-11-17",
+        "end": "2028-12-16",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2028-12-17",
+        "end": "2029-01-14",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2029-01-15",
+        "end": "2029-02-13",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2029-02-14",
+        "end": "2029-03-15",
+        "days": 30
+      },
+      {
+        "year": 1450,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2029-03-16",
+        "end": "2029-04-13",
+        "days": 29
+      },
+      {
+        "year": 1450,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2029-04-14",
+        "end": "2029-05-13",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2029-05-14",
+        "end": "2029-06-12",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2029-06-13",
+        "end": "2029-07-11",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2029-07-12",
+        "end": "2029-08-10",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2029-08-11",
+        "end": "2029-09-08",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2029-09-09",
+        "end": "2029-10-07",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2029-10-08",
+        "end": "2029-11-06",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2029-11-07",
+        "end": "2029-12-05",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2029-12-06",
+        "end": "2030-01-04",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2030-01-05",
+        "end": "2030-02-02",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 10,
+        "monthName": "Shawwal",
+        "monthNative": "شوال",
+        "start": "2030-02-03",
+        "end": "2030-03-04",
+        "days": 30
+      },
+      {
+        "year": 1451,
+        "month": 11,
+        "monthName": "Dhuʻl-Qiʻdah",
+        "monthNative": "ذو القعدة",
+        "start": "2030-03-05",
+        "end": "2030-04-02",
+        "days": 29
+      },
+      {
+        "year": 1451,
+        "month": 12,
+        "monthName": "Dhuʻl-Hijjah",
+        "monthNative": "ذو الحجة",
+        "start": "2030-04-03",
+        "end": "2030-05-02",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 1,
+        "monthName": "Muharram",
+        "monthNative": "محرم",
+        "start": "2030-05-03",
+        "end": "2030-06-01",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 2,
+        "monthName": "Safar",
+        "monthNative": "صفر",
+        "start": "2030-06-02",
+        "end": "2030-06-30",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 3,
+        "monthName": "Rabiʻ I",
+        "monthNative": "ربيع الأول",
+        "start": "2030-07-01",
+        "end": "2030-07-30",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 4,
+        "monthName": "Rabiʻ II",
+        "monthNative": "ربيع الآخر",
+        "start": "2030-07-31",
+        "end": "2030-08-28",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 5,
+        "monthName": "Jumada I",
+        "monthNative": "جمادى الأولى",
+        "start": "2030-08-29",
+        "end": "2030-09-27",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 6,
+        "monthName": "Jumada II",
+        "monthNative": "جمادى الآخرة",
+        "start": "2030-09-28",
+        "end": "2030-10-26",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 7,
+        "monthName": "Rajab",
+        "monthNative": "رجب",
+        "start": "2030-10-27",
+        "end": "2030-11-25",
+        "days": 30
+      },
+      {
+        "year": 1452,
+        "month": 8,
+        "monthName": "Shaʻban",
+        "monthNative": "شعبان",
+        "start": "2030-11-26",
+        "end": "2030-12-24",
+        "days": 29
+      },
+      {
+        "year": 1452,
+        "month": 9,
+        "monthName": "Ramadan",
+        "monthNative": "رمضان",
+        "start": "2030-12-25",
+        "end": "2031-01-23",
+        "days": 30
+      }
+    ],
+    "hebrew": [
+      {
+        "year": 5786,
+        "month": 5,
+        "monthName": "Shevat",
+        "monthNative": "שבט",
+        "start": "2026-01-19",
+        "end": "2026-02-17",
+        "days": 30
+      },
+      {
+        "year": 5786,
+        "month": 6,
+        "monthName": "Adar",
+        "monthNative": "אדר",
+        "start": "2026-02-18",
+        "end": "2026-03-18",
+        "days": 29
+      },
+      {
+        "year": 5786,
+        "month": 7,
+        "monthName": "Nisan",
+        "monthNative": "ניסן",
+        "start": "2026-03-19",
+        "end": "2026-04-17",
+        "days": 30
+      },
+      {
+        "year": 5786,
+        "month": 8,
+        "monthName": "Iyar",
+        "monthNative": "אייר",
+        "start": "2026-04-18",
+        "end": "2026-05-16",
+        "days": 29
+      },
+      {
+        "year": 5786,
+        "month": 9,
+        "monthName": "Sivan",
+        "monthNative": "סיוון",
+        "start": "2026-05-17",
+        "end": "2026-06-15",
+        "days": 30
+      },
+      {
+        "year": 5786,
+        "month": 10,
+        "monthName": "Tamuz",
+        "monthNative": "תמוז",
+        "start": "2026-06-16",
+        "end": "2026-07-14",
+        "days": 29
+      },
+      {
+        "year": 5786,
+        "month": 11,
+        "monthName": "Av",
+        "monthNative": "אב",
+        "start": "2026-07-15",
+        "end": "2026-08-13",
+        "days": 30
+      },
+      {
+        "year": 5786,
+        "month": 12,
+        "monthName": "Elul",
+        "monthNative": "אלול",
+        "start": "2026-08-14",
+        "end": "2026-09-11",
+        "days": 29
+      },
+      {
+        "year": 5787,
+        "month": 1,
+        "monthName": "Tishri",
+        "monthNative": "תשרי",
+        "start": "2026-09-12",
+        "end": "2026-10-11",
+        "days": 30
+      },
+      {
+        "year": 5787,
+        "month": 2,
+        "monthName": "Heshvan",
+        "monthNative": "חשוון",
+        "start": "2026-10-12",
+        "end": "2026-11-10",
+        "days": 30
+      },
+      {
+        "year": 5787,
+        "month": 3,
+        "monthName": "Kislev",
+        "monthNative": "כסלו",
+        "start": "2026-11-11",
+        "end": "2026-12-10",
+        "days": 30
+      },
+      {
+        "year": 5787,
+        "month": 4,
+        "monthName": "Tevet",
+        "monthNative": "טבת",
+        "start": "2026-12-11",
+        "end": "2027-01-08",
+        "days": 29
+      },
+      {
+        "year": 5787,
+        "month": 5,
+        "monthName": "Shevat",
+        "monthNative": "שבט",
+        "start": "2027-01-09",
+        "end": "2027-02-07",
+        "days": 30
+      },
+      {
+        "year": 5787,
+        "month": 6,
+        "monthName": "Adar I",
+        "monthNative": "אדר א׳",
+        "start": "2027-02-08",
+        "end": "2027-03-09",
+        "days": 30
+      },
+      {
+        "year": 5787,
+        "month": 7,
+        "monthName": "Adar II",
+        "monthNative": "אדר ב׳",
+        "start": "2027-03-10",
+        "end": "2027-04-07",
+        "days": 29
+      },
+      {
+        "year": 5787,
+        "month": 8,
+        "monthName": "Nisan",
+        "monthNative": "ניסן",
+        "start": "2027-04-08",
+        "end": "2027-05-07",
+        "days": 30
+      },
+      {
+        "year": 5787,
+        "month": 9,
+        "monthName": "Iyar",
+        "monthNative": "אייר",
+        "start": "2027-05-08",
+        "end": "2027-06-05",
+        "days": 29
+      },
+      {
+        "year": 5787,
+        "month": 10,
+        "monthName": "Sivan",
+        "monthNative": "סיוון",
+        "start": "2027-06-06",
+        "end": "2027-07-05",
+        "days": 30
+      },
+      {
+        "year": 5787,
+        "month": 11,
+        "monthName": "Tamuz",
+        "monthNative": "תמוז",
+        "start": "2027-07-06",
+        "end": "2027-08-03",
+        "days": 29
+      },
+      {
+        "year": 5787,
+        "month": 12,
+        "monthName": "Av",
+        "monthNative": "אב",
+        "start": "2027-08-04",
+        "end": "2027-09-02",
+        "days": 30
+      },
+      {
+        "year": 5787,
+        "month": 13,
+        "monthName": "Elul",
+        "monthNative": "אלול",
+        "start": "2027-09-03",
+        "end": "2027-10-01",
+        "days": 29
+      },
+      {
+        "year": 5788,
+        "month": 1,
+        "monthName": "Tishri",
+        "monthNative": "תשרי",
+        "start": "2027-10-02",
+        "end": "2027-10-31",
+        "days": 30
+      },
+      {
+        "year": 5788,
+        "month": 2,
+        "monthName": "Heshvan",
+        "monthNative": "חשוון",
+        "start": "2027-11-01",
+        "end": "2027-11-30",
+        "days": 30
+      },
+      {
+        "year": 5788,
+        "month": 3,
+        "monthName": "Kislev",
+        "monthNative": "כסלו",
+        "start": "2027-12-01",
+        "end": "2027-12-30",
+        "days": 30
+      },
+      {
+        "year": 5788,
+        "month": 4,
+        "monthName": "Tevet",
+        "monthNative": "טבת",
+        "start": "2027-12-31",
+        "end": "2028-01-28",
+        "days": 29
+      },
+      {
+        "year": 5788,
+        "month": 5,
+        "monthName": "Shevat",
+        "monthNative": "שבט",
+        "start": "2028-01-29",
+        "end": "2028-02-27",
+        "days": 30
+      },
+      {
+        "year": 5788,
+        "month": 6,
+        "monthName": "Adar",
+        "monthNative": "אדר",
+        "start": "2028-02-28",
+        "end": "2028-03-27",
+        "days": 29
+      },
+      {
+        "year": 5788,
+        "month": 7,
+        "monthName": "Nisan",
+        "monthNative": "ניסן",
+        "start": "2028-03-28",
+        "end": "2028-04-26",
+        "days": 30
+      },
+      {
+        "year": 5788,
+        "month": 8,
+        "monthName": "Iyar",
+        "monthNative": "אייר",
+        "start": "2028-04-27",
+        "end": "2028-05-25",
+        "days": 29
+      },
+      {
+        "year": 5788,
+        "month": 9,
+        "monthName": "Sivan",
+        "monthNative": "סיוון",
+        "start": "2028-05-26",
+        "end": "2028-06-24",
+        "days": 30
+      },
+      {
+        "year": 5788,
+        "month": 10,
+        "monthName": "Tamuz",
+        "monthNative": "תמוז",
+        "start": "2028-06-25",
+        "end": "2028-07-23",
+        "days": 29
+      },
+      {
+        "year": 5788,
+        "month": 11,
+        "monthName": "Av",
+        "monthNative": "אב",
+        "start": "2028-07-24",
+        "end": "2028-08-22",
+        "days": 30
+      },
+      {
+        "year": 5788,
+        "month": 12,
+        "monthName": "Elul",
+        "monthNative": "אלול",
+        "start": "2028-08-23",
+        "end": "2028-09-20",
+        "days": 29
+      },
+      {
+        "year": 5789,
+        "month": 1,
+        "monthName": "Tishri",
+        "monthNative": "תשרי",
+        "start": "2028-09-21",
+        "end": "2028-10-20",
+        "days": 30
+      },
+      {
+        "year": 5789,
+        "month": 2,
+        "monthName": "Heshvan",
+        "monthNative": "חשוון",
+        "start": "2028-10-21",
+        "end": "2028-11-18",
+        "days": 29
+      },
+      {
+        "year": 5789,
+        "month": 3,
+        "monthName": "Kislev",
+        "monthNative": "כסלו",
+        "start": "2028-11-19",
+        "end": "2028-12-18",
+        "days": 30
+      },
+      {
+        "year": 5789,
+        "month": 4,
+        "monthName": "Tevet",
+        "monthNative": "טבת",
+        "start": "2028-12-19",
+        "end": "2029-01-16",
+        "days": 29
+      },
+      {
+        "year": 5789,
+        "month": 5,
+        "monthName": "Shevat",
+        "monthNative": "שבט",
+        "start": "2029-01-17",
+        "end": "2029-02-15",
+        "days": 30
+      },
+      {
+        "year": 5789,
+        "month": 6,
+        "monthName": "Adar",
+        "monthNative": "אדר",
+        "start": "2029-02-16",
+        "end": "2029-03-16",
+        "days": 29
+      },
+      {
+        "year": 5789,
+        "month": 7,
+        "monthName": "Nisan",
+        "monthNative": "ניסן",
+        "start": "2029-03-17",
+        "end": "2029-04-15",
+        "days": 30
+      },
+      {
+        "year": 5789,
+        "month": 8,
+        "monthName": "Iyar",
+        "monthNative": "אייר",
+        "start": "2029-04-16",
+        "end": "2029-05-14",
+        "days": 29
+      },
+      {
+        "year": 5789,
+        "month": 9,
+        "monthName": "Sivan",
+        "monthNative": "סיוון",
+        "start": "2029-05-15",
+        "end": "2029-06-13",
+        "days": 30
+      },
+      {
+        "year": 5789,
+        "month": 10,
+        "monthName": "Tamuz",
+        "monthNative": "תמוז",
+        "start": "2029-06-14",
+        "end": "2029-07-12",
+        "days": 29
+      },
+      {
+        "year": 5789,
+        "month": 11,
+        "monthName": "Av",
+        "monthNative": "אב",
+        "start": "2029-07-13",
+        "end": "2029-08-11",
+        "days": 30
+      },
+      {
+        "year": 5789,
+        "month": 12,
+        "monthName": "Elul",
+        "monthNative": "אלול",
+        "start": "2029-08-12",
+        "end": "2029-09-09",
+        "days": 29
+      },
+      {
+        "year": 5790,
+        "month": 1,
+        "monthName": "Tishri",
+        "monthNative": "תשרי",
+        "start": "2029-09-10",
+        "end": "2029-10-09",
+        "days": 30
+      },
+      {
+        "year": 5790,
+        "month": 2,
+        "monthName": "Heshvan",
+        "monthNative": "חשוון",
+        "start": "2029-10-10",
+        "end": "2029-11-07",
+        "days": 29
+      },
+      {
+        "year": 5790,
+        "month": 3,
+        "monthName": "Kislev",
+        "monthNative": "כסלו",
+        "start": "2029-11-08",
+        "end": "2029-12-06",
+        "days": 29
+      },
+      {
+        "year": 5790,
+        "month": 4,
+        "monthName": "Tevet",
+        "monthNative": "טבת",
+        "start": "2029-12-07",
+        "end": "2030-01-04",
+        "days": 29
+      },
+      {
+        "year": 5790,
+        "month": 5,
+        "monthName": "Shevat",
+        "monthNative": "שבט",
+        "start": "2030-01-05",
+        "end": "2030-02-03",
+        "days": 30
+      },
+      {
+        "year": 5790,
+        "month": 6,
+        "monthName": "Adar I",
+        "monthNative": "אדר א׳",
+        "start": "2030-02-04",
+        "end": "2030-03-05",
+        "days": 30
+      },
+      {
+        "year": 5790,
+        "month": 7,
+        "monthName": "Adar II",
+        "monthNative": "אדר ב׳",
+        "start": "2030-03-06",
+        "end": "2030-04-03",
+        "days": 29
+      },
+      {
+        "year": 5790,
+        "month": 8,
+        "monthName": "Nisan",
+        "monthNative": "ניסן",
+        "start": "2030-04-04",
+        "end": "2030-05-03",
+        "days": 30
+      },
+      {
+        "year": 5790,
+        "month": 9,
+        "monthName": "Iyar",
+        "monthNative": "אייר",
+        "start": "2030-05-04",
+        "end": "2030-06-01",
+        "days": 29
+      },
+      {
+        "year": 5790,
+        "month": 10,
+        "monthName": "Sivan",
+        "monthNative": "סיוון",
+        "start": "2030-06-02",
+        "end": "2030-07-01",
+        "days": 30
+      },
+      {
+        "year": 5790,
+        "month": 11,
+        "monthName": "Tamuz",
+        "monthNative": "תמוז",
+        "start": "2030-07-02",
+        "end": "2030-07-30",
+        "days": 29
+      },
+      {
+        "year": 5790,
+        "month": 12,
+        "monthName": "Av",
+        "monthNative": "אב",
+        "start": "2030-07-31",
+        "end": "2030-08-29",
+        "days": 30
+      },
+      {
+        "year": 5790,
+        "month": 13,
+        "monthName": "Elul",
+        "monthNative": "אלול",
+        "start": "2030-08-30",
+        "end": "2030-09-27",
+        "days": 29
+      },
+      {
+        "year": 5791,
+        "month": 1,
+        "monthName": "Tishri",
+        "monthNative": "תשרי",
+        "start": "2030-09-28",
+        "end": "2030-10-27",
+        "days": 30
+      },
+      {
+        "year": 5791,
+        "month": 2,
+        "monthName": "Heshvan",
+        "monthNative": "חשוון",
+        "start": "2030-10-28",
+        "end": "2030-11-26",
+        "days": 30
+      },
+      {
+        "year": 5791,
+        "month": 3,
+        "monthName": "Kislev",
+        "monthNative": "כסלו",
+        "start": "2030-11-27",
+        "end": "2030-12-26",
+        "days": 30
+      },
+      {
+        "year": 5791,
+        "month": 4,
+        "monthName": "Tevet",
+        "monthNative": "טבת",
+        "start": "2030-12-27",
+        "end": "2031-01-24",
+        "days": 29
+      }
+    ],
+    "persian": [
+      {
+        "year": 1404,
+        "month": 11,
+        "monthName": "Bahman",
+        "monthNative": "بهمن",
+        "start": "2026-01-21",
+        "end": "2026-02-19",
+        "days": 30
+      },
+      {
+        "year": 1404,
+        "month": 12,
+        "monthName": "Esfand",
+        "monthNative": "اسفند",
+        "start": "2026-02-20",
+        "end": "2026-03-20",
+        "days": 29
+      },
+      {
+        "year": 1405,
+        "month": 1,
+        "monthName": "Farvardin",
+        "monthNative": "فروردین",
+        "start": "2026-03-21",
+        "end": "2026-04-20",
+        "days": 31
+      },
+      {
+        "year": 1405,
+        "month": 2,
+        "monthName": "Ordibehesht",
+        "monthNative": "اردیبهشت",
+        "start": "2026-04-21",
+        "end": "2026-05-21",
+        "days": 31
+      },
+      {
+        "year": 1405,
+        "month": 3,
+        "monthName": "Khordad",
+        "monthNative": "خرداد",
+        "start": "2026-05-22",
+        "end": "2026-06-21",
+        "days": 31
+      },
+      {
+        "year": 1405,
+        "month": 4,
+        "monthName": "Tir",
+        "monthNative": "تیر",
+        "start": "2026-06-22",
+        "end": "2026-07-22",
+        "days": 31
+      },
+      {
+        "year": 1405,
+        "month": 5,
+        "monthName": "Mordad",
+        "monthNative": "مرداد",
+        "start": "2026-07-23",
+        "end": "2026-08-22",
+        "days": 31
+      },
+      {
+        "year": 1405,
+        "month": 6,
+        "monthName": "Shahrivar",
+        "monthNative": "شهریور",
+        "start": "2026-08-23",
+        "end": "2026-09-22",
+        "days": 31
+      },
+      {
+        "year": 1405,
+        "month": 7,
+        "monthName": "Mehr",
+        "monthNative": "مهر",
+        "start": "2026-09-23",
+        "end": "2026-10-22",
+        "days": 30
+      },
+      {
+        "year": 1405,
+        "month": 8,
+        "monthName": "Aban",
+        "monthNative": "آبان",
+        "start": "2026-10-23",
+        "end": "2026-11-21",
+        "days": 30
+      },
+      {
+        "year": 1405,
+        "month": 9,
+        "monthName": "Azar",
+        "monthNative": "آذر",
+        "start": "2026-11-22",
+        "end": "2026-12-21",
+        "days": 30
+      },
+      {
+        "year": 1405,
+        "month": 10,
+        "monthName": "Dey",
+        "monthNative": "دی",
+        "start": "2026-12-22",
+        "end": "2027-01-20",
+        "days": 30
+      },
+      {
+        "year": 1405,
+        "month": 11,
+        "monthName": "Bahman",
+        "monthNative": "بهمن",
+        "start": "2027-01-21",
+        "end": "2027-02-19",
+        "days": 30
+      },
+      {
+        "year": 1405,
+        "month": 12,
+        "monthName": "Esfand",
+        "monthNative": "اسفند",
+        "start": "2027-02-20",
+        "end": "2027-03-20",
+        "days": 29
+      },
+      {
+        "year": 1406,
+        "month": 1,
+        "monthName": "Farvardin",
+        "monthNative": "فروردین",
+        "start": "2027-03-21",
+        "end": "2027-04-20",
+        "days": 31
+      },
+      {
+        "year": 1406,
+        "month": 2,
+        "monthName": "Ordibehesht",
+        "monthNative": "اردیبهشت",
+        "start": "2027-04-21",
+        "end": "2027-05-21",
+        "days": 31
+      },
+      {
+        "year": 1406,
+        "month": 3,
+        "monthName": "Khordad",
+        "monthNative": "خرداد",
+        "start": "2027-05-22",
+        "end": "2027-06-21",
+        "days": 31
+      },
+      {
+        "year": 1406,
+        "month": 4,
+        "monthName": "Tir",
+        "monthNative": "تیر",
+        "start": "2027-06-22",
+        "end": "2027-07-22",
+        "days": 31
+      },
+      {
+        "year": 1406,
+        "month": 5,
+        "monthName": "Mordad",
+        "monthNative": "مرداد",
+        "start": "2027-07-23",
+        "end": "2027-08-22",
+        "days": 31
+      },
+      {
+        "year": 1406,
+        "month": 6,
+        "monthName": "Shahrivar",
+        "monthNative": "شهریور",
+        "start": "2027-08-23",
+        "end": "2027-09-22",
+        "days": 31
+      },
+      {
+        "year": 1406,
+        "month": 7,
+        "monthName": "Mehr",
+        "monthNative": "مهر",
+        "start": "2027-09-23",
+        "end": "2027-10-22",
+        "days": 30
+      },
+      {
+        "year": 1406,
+        "month": 8,
+        "monthName": "Aban",
+        "monthNative": "آبان",
+        "start": "2027-10-23",
+        "end": "2027-11-21",
+        "days": 30
+      },
+      {
+        "year": 1406,
+        "month": 9,
+        "monthName": "Azar",
+        "monthNative": "آذر",
+        "start": "2027-11-22",
+        "end": "2027-12-21",
+        "days": 30
+      },
+      {
+        "year": 1406,
+        "month": 10,
+        "monthName": "Dey",
+        "monthNative": "دی",
+        "start": "2027-12-22",
+        "end": "2028-01-20",
+        "days": 30
+      },
+      {
+        "year": 1406,
+        "month": 11,
+        "monthName": "Bahman",
+        "monthNative": "بهمن",
+        "start": "2028-01-21",
+        "end": "2028-02-19",
+        "days": 30
+      },
+      {
+        "year": 1406,
+        "month": 12,
+        "monthName": "Esfand",
+        "monthNative": "اسفند",
+        "start": "2028-02-20",
+        "end": "2028-03-19",
+        "days": 29
+      },
+      {
+        "year": 1407,
+        "month": 1,
+        "monthName": "Farvardin",
+        "monthNative": "فروردین",
+        "start": "2028-03-20",
+        "end": "2028-04-19",
+        "days": 31
+      },
+      {
+        "year": 1407,
+        "month": 2,
+        "monthName": "Ordibehesht",
+        "monthNative": "اردیبهشت",
+        "start": "2028-04-20",
+        "end": "2028-05-20",
+        "days": 31
+      },
+      {
+        "year": 1407,
+        "month": 3,
+        "monthName": "Khordad",
+        "monthNative": "خرداد",
+        "start": "2028-05-21",
+        "end": "2028-06-20",
+        "days": 31
+      },
+      {
+        "year": 1407,
+        "month": 4,
+        "monthName": "Tir",
+        "monthNative": "تیر",
+        "start": "2028-06-21",
+        "end": "2028-07-21",
+        "days": 31
+      },
+      {
+        "year": 1407,
+        "month": 5,
+        "monthName": "Mordad",
+        "monthNative": "مرداد",
+        "start": "2028-07-22",
+        "end": "2028-08-21",
+        "days": 31
+      },
+      {
+        "year": 1407,
+        "month": 6,
+        "monthName": "Shahrivar",
+        "monthNative": "شهریور",
+        "start": "2028-08-22",
+        "end": "2028-09-21",
+        "days": 31
+      },
+      {
+        "year": 1407,
+        "month": 7,
+        "monthName": "Mehr",
+        "monthNative": "مهر",
+        "start": "2028-09-22",
+        "end": "2028-10-21",
+        "days": 30
+      },
+      {
+        "year": 1407,
+        "month": 8,
+        "monthName": "Aban",
+        "monthNative": "آبان",
+        "start": "2028-10-22",
+        "end": "2028-11-20",
+        "days": 30
+      },
+      {
+        "year": 1407,
+        "month": 9,
+        "monthName": "Azar",
+        "monthNative": "آذر",
+        "start": "2028-11-21",
+        "end": "2028-12-20",
+        "days": 30
+      },
+      {
+        "year": 1407,
+        "month": 10,
+        "monthName": "Dey",
+        "monthNative": "دی",
+        "start": "2028-12-21",
+        "end": "2029-01-19",
+        "days": 30
+      },
+      {
+        "year": 1407,
+        "month": 11,
+        "monthName": "Bahman",
+        "monthNative": "بهمن",
+        "start": "2029-01-20",
+        "end": "2029-02-18",
+        "days": 30
+      },
+      {
+        "year": 1407,
+        "month": 12,
+        "monthName": "Esfand",
+        "monthNative": "اسفند",
+        "start": "2029-02-19",
+        "end": "2029-03-19",
+        "days": 29
+      },
+      {
+        "year": 1408,
+        "month": 1,
+        "monthName": "Farvardin",
+        "monthNative": "فروردین",
+        "start": "2029-03-20",
+        "end": "2029-04-19",
+        "days": 31
+      },
+      {
+        "year": 1408,
+        "month": 2,
+        "monthName": "Ordibehesht",
+        "monthNative": "اردیبهشت",
+        "start": "2029-04-20",
+        "end": "2029-05-20",
+        "days": 31
+      },
+      {
+        "year": 1408,
+        "month": 3,
+        "monthName": "Khordad",
+        "monthNative": "خرداد",
+        "start": "2029-05-21",
+        "end": "2029-06-20",
+        "days": 31
+      },
+      {
+        "year": 1408,
+        "month": 4,
+        "monthName": "Tir",
+        "monthNative": "تیر",
+        "start": "2029-06-21",
+        "end": "2029-07-21",
+        "days": 31
+      },
+      {
+        "year": 1408,
+        "month": 5,
+        "monthName": "Mordad",
+        "monthNative": "مرداد",
+        "start": "2029-07-22",
+        "end": "2029-08-21",
+        "days": 31
+      },
+      {
+        "year": 1408,
+        "month": 6,
+        "monthName": "Shahrivar",
+        "monthNative": "شهریور",
+        "start": "2029-08-22",
+        "end": "2029-09-21",
+        "days": 31
+      },
+      {
+        "year": 1408,
+        "month": 7,
+        "monthName": "Mehr",
+        "monthNative": "مهر",
+        "start": "2029-09-22",
+        "end": "2029-10-21",
+        "days": 30
+      },
+      {
+        "year": 1408,
+        "month": 8,
+        "monthName": "Aban",
+        "monthNative": "آبان",
+        "start": "2029-10-22",
+        "end": "2029-11-20",
+        "days": 30
+      },
+      {
+        "year": 1408,
+        "month": 9,
+        "monthName": "Azar",
+        "monthNative": "آذر",
+        "start": "2029-11-21",
+        "end": "2029-12-20",
+        "days": 30
+      },
+      {
+        "year": 1408,
+        "month": 10,
+        "monthName": "Dey",
+        "monthNative": "دی",
+        "start": "2029-12-21",
+        "end": "2030-01-19",
+        "days": 30
+      },
+      {
+        "year": 1408,
+        "month": 11,
+        "monthName": "Bahman",
+        "monthNative": "بهمن",
+        "start": "2030-01-20",
+        "end": "2030-02-18",
+        "days": 30
+      },
+      {
+        "year": 1408,
+        "month": 12,
+        "monthName": "Esfand",
+        "monthNative": "اسفند",
+        "start": "2030-02-19",
+        "end": "2030-03-20",
+        "days": 30
+      },
+      {
+        "year": 1409,
+        "month": 1,
+        "monthName": "Farvardin",
+        "monthNative": "فروردین",
+        "start": "2030-03-21",
+        "end": "2030-04-20",
+        "days": 31
+      },
+      {
+        "year": 1409,
+        "month": 2,
+        "monthName": "Ordibehesht",
+        "monthNative": "اردیبهشت",
+        "start": "2030-04-21",
+        "end": "2030-05-21",
+        "days": 31
+      },
+      {
+        "year": 1409,
+        "month": 3,
+        "monthName": "Khordad",
+        "monthNative": "خرداد",
+        "start": "2030-05-22",
+        "end": "2030-06-21",
+        "days": 31
+      },
+      {
+        "year": 1409,
+        "month": 4,
+        "monthName": "Tir",
+        "monthNative": "تیر",
+        "start": "2030-06-22",
+        "end": "2030-07-22",
+        "days": 31
+      },
+      {
+        "year": 1409,
+        "month": 5,
+        "monthName": "Mordad",
+        "monthNative": "مرداد",
+        "start": "2030-07-23",
+        "end": "2030-08-22",
+        "days": 31
+      },
+      {
+        "year": 1409,
+        "month": 6,
+        "monthName": "Shahrivar",
+        "monthNative": "شهریور",
+        "start": "2030-08-23",
+        "end": "2030-09-22",
+        "days": 31
+      },
+      {
+        "year": 1409,
+        "month": 7,
+        "monthName": "Mehr",
+        "monthNative": "مهر",
+        "start": "2030-09-23",
+        "end": "2030-10-22",
+        "days": 30
+      },
+      {
+        "year": 1409,
+        "month": 8,
+        "monthName": "Aban",
+        "monthNative": "آبان",
+        "start": "2030-10-23",
+        "end": "2030-11-21",
+        "days": 30
+      },
+      {
+        "year": 1409,
+        "month": 9,
+        "monthName": "Azar",
+        "monthNative": "آذر",
+        "start": "2030-11-22",
+        "end": "2030-12-21",
+        "days": 30
+      },
+      {
+        "year": 1409,
+        "month": 10,
+        "monthName": "Dey",
+        "monthNative": "دی",
+        "start": "2030-12-22",
+        "end": "2031-01-20",
+        "days": 30
+      }
+    ],
+    "indian": [
+      {
+        "year": 1947,
+        "month": 11,
+        "monthName": "Magha",
+        "monthNative": "माघ",
+        "start": "2026-01-21",
+        "end": "2026-02-19",
+        "days": 30
+      },
+      {
+        "year": 1947,
+        "month": 12,
+        "monthName": "Phalguna",
+        "monthNative": "फाल्गुन",
+        "start": "2026-02-20",
+        "end": "2026-03-21",
+        "days": 30
+      },
+      {
+        "year": 1948,
+        "month": 1,
+        "monthName": "Chaitra",
+        "monthNative": "चैत्र",
+        "start": "2026-03-22",
+        "end": "2026-04-20",
+        "days": 30
+      },
+      {
+        "year": 1948,
+        "month": 2,
+        "monthName": "Vaisakha",
+        "monthNative": "वैशाख",
+        "start": "2026-04-21",
+        "end": "2026-05-21",
+        "days": 31
+      },
+      {
+        "year": 1948,
+        "month": 3,
+        "monthName": "Jyaistha",
+        "monthNative": "ज्येष्ठ",
+        "start": "2026-05-22",
+        "end": "2026-06-21",
+        "days": 31
+      },
+      {
+        "year": 1948,
+        "month": 4,
+        "monthName": "Asadha",
+        "monthNative": "आषाढ़",
+        "start": "2026-06-22",
+        "end": "2026-07-22",
+        "days": 31
+      },
+      {
+        "year": 1948,
+        "month": 5,
+        "monthName": "Sravana",
+        "monthNative": "श्रावण",
+        "start": "2026-07-23",
+        "end": "2026-08-22",
+        "days": 31
+      },
+      {
+        "year": 1948,
+        "month": 6,
+        "monthName": "Bhadra",
+        "monthNative": "भाद्रपद",
+        "start": "2026-08-23",
+        "end": "2026-09-22",
+        "days": 31
+      },
+      {
+        "year": 1948,
+        "month": 7,
+        "monthName": "Asvina",
+        "monthNative": "अश्विन",
+        "start": "2026-09-23",
+        "end": "2026-10-22",
+        "days": 30
+      },
+      {
+        "year": 1948,
+        "month": 8,
+        "monthName": "Kartika",
+        "monthNative": "कार्तिक",
+        "start": "2026-10-23",
+        "end": "2026-11-21",
+        "days": 30
+      },
+      {
+        "year": 1948,
+        "month": 9,
+        "monthName": "Agrahayana",
+        "monthNative": "अग्रहायण",
+        "start": "2026-11-22",
+        "end": "2026-12-21",
+        "days": 30
+      },
+      {
+        "year": 1948,
+        "month": 10,
+        "monthName": "Pausa",
+        "monthNative": "पौष",
+        "start": "2026-12-22",
+        "end": "2027-01-20",
+        "days": 30
+      },
+      {
+        "year": 1948,
+        "month": 11,
+        "monthName": "Magha",
+        "monthNative": "माघ",
+        "start": "2027-01-21",
+        "end": "2027-02-19",
+        "days": 30
+      },
+      {
+        "year": 1948,
+        "month": 12,
+        "monthName": "Phalguna",
+        "monthNative": "फाल्गुन",
+        "start": "2027-02-20",
+        "end": "2027-03-21",
+        "days": 30
+      },
+      {
+        "year": 1949,
+        "month": 1,
+        "monthName": "Chaitra",
+        "monthNative": "चैत्र",
+        "start": "2027-03-22",
+        "end": "2027-04-20",
+        "days": 30
+      },
+      {
+        "year": 1949,
+        "month": 2,
+        "monthName": "Vaisakha",
+        "monthNative": "वैशाख",
+        "start": "2027-04-21",
+        "end": "2027-05-21",
+        "days": 31
+      },
+      {
+        "year": 1949,
+        "month": 3,
+        "monthName": "Jyaistha",
+        "monthNative": "ज्येष्ठ",
+        "start": "2027-05-22",
+        "end": "2027-06-21",
+        "days": 31
+      },
+      {
+        "year": 1949,
+        "month": 4,
+        "monthName": "Asadha",
+        "monthNative": "आषाढ़",
+        "start": "2027-06-22",
+        "end": "2027-07-22",
+        "days": 31
+      },
+      {
+        "year": 1949,
+        "month": 5,
+        "monthName": "Sravana",
+        "monthNative": "श्रावण",
+        "start": "2027-07-23",
+        "end": "2027-08-22",
+        "days": 31
+      },
+      {
+        "year": 1949,
+        "month": 6,
+        "monthName": "Bhadra",
+        "monthNative": "भाद्रपद",
+        "start": "2027-08-23",
+        "end": "2027-09-22",
+        "days": 31
+      },
+      {
+        "year": 1949,
+        "month": 7,
+        "monthName": "Asvina",
+        "monthNative": "अश्विन",
+        "start": "2027-09-23",
+        "end": "2027-10-22",
+        "days": 30
+      },
+      {
+        "year": 1949,
+        "month": 8,
+        "monthName": "Kartika",
+        "monthNative": "कार्तिक",
+        "start": "2027-10-23",
+        "end": "2027-11-21",
+        "days": 30
+      },
+      {
+        "year": 1949,
+        "month": 9,
+        "monthName": "Agrahayana",
+        "monthNative": "अग्रहायण",
+        "start": "2027-11-22",
+        "end": "2027-12-21",
+        "days": 30
+      },
+      {
+        "year": 1949,
+        "month": 10,
+        "monthName": "Pausa",
+        "monthNative": "पौष",
+        "start": "2027-12-22",
+        "end": "2028-01-20",
+        "days": 30
+      },
+      {
+        "year": 1949,
+        "month": 11,
+        "monthName": "Magha",
+        "monthNative": "माघ",
+        "start": "2028-01-21",
+        "end": "2028-02-19",
+        "days": 30
+      },
+      {
+        "year": 1949,
+        "month": 12,
+        "monthName": "Phalguna",
+        "monthNative": "फाल्गुन",
+        "start": "2028-02-20",
+        "end": "2028-03-20",
+        "days": 30
+      },
+      {
+        "year": 1950,
+        "month": 1,
+        "monthName": "Chaitra",
+        "monthNative": "चैत्र",
+        "start": "2028-03-21",
+        "end": "2028-04-20",
+        "days": 31
+      },
+      {
+        "year": 1950,
+        "month": 2,
+        "monthName": "Vaisakha",
+        "monthNative": "वैशाख",
+        "start": "2028-04-21",
+        "end": "2028-05-21",
+        "days": 31
+      },
+      {
+        "year": 1950,
+        "month": 3,
+        "monthName": "Jyaistha",
+        "monthNative": "ज्येष्ठ",
+        "start": "2028-05-22",
+        "end": "2028-06-21",
+        "days": 31
+      },
+      {
+        "year": 1950,
+        "month": 4,
+        "monthName": "Asadha",
+        "monthNative": "आषाढ़",
+        "start": "2028-06-22",
+        "end": "2028-07-22",
+        "days": 31
+      },
+      {
+        "year": 1950,
+        "month": 5,
+        "monthName": "Sravana",
+        "monthNative": "श्रावण",
+        "start": "2028-07-23",
+        "end": "2028-08-22",
+        "days": 31
+      },
+      {
+        "year": 1950,
+        "month": 6,
+        "monthName": "Bhadra",
+        "monthNative": "भाद्रपद",
+        "start": "2028-08-23",
+        "end": "2028-09-22",
+        "days": 31
+      },
+      {
+        "year": 1950,
+        "month": 7,
+        "monthName": "Asvina",
+        "monthNative": "अश्विन",
+        "start": "2028-09-23",
+        "end": "2028-10-22",
+        "days": 30
+      },
+      {
+        "year": 1950,
+        "month": 8,
+        "monthName": "Kartika",
+        "monthNative": "कार्तिक",
+        "start": "2028-10-23",
+        "end": "2028-11-21",
+        "days": 30
+      },
+      {
+        "year": 1950,
+        "month": 9,
+        "monthName": "Agrahayana",
+        "monthNative": "अग्रहायण",
+        "start": "2028-11-22",
+        "end": "2028-12-21",
+        "days": 30
+      },
+      {
+        "year": 1950,
+        "month": 10,
+        "monthName": "Pausa",
+        "monthNative": "पौष",
+        "start": "2028-12-22",
+        "end": "2029-01-20",
+        "days": 30
+      },
+      {
+        "year": 1950,
+        "month": 11,
+        "monthName": "Magha",
+        "monthNative": "माघ",
+        "start": "2029-01-21",
+        "end": "2029-02-19",
+        "days": 30
+      },
+      {
+        "year": 1950,
+        "month": 12,
+        "monthName": "Phalguna",
+        "monthNative": "फाल्गुन",
+        "start": "2029-02-20",
+        "end": "2029-03-21",
+        "days": 30
+      },
+      {
+        "year": 1951,
+        "month": 1,
+        "monthName": "Chaitra",
+        "monthNative": "चैत्र",
+        "start": "2029-03-22",
+        "end": "2029-04-20",
+        "days": 30
+      },
+      {
+        "year": 1951,
+        "month": 2,
+        "monthName": "Vaisakha",
+        "monthNative": "वैशाख",
+        "start": "2029-04-21",
+        "end": "2029-05-21",
+        "days": 31
+      },
+      {
+        "year": 1951,
+        "month": 3,
+        "monthName": "Jyaistha",
+        "monthNative": "ज्येष्ठ",
+        "start": "2029-05-22",
+        "end": "2029-06-21",
+        "days": 31
+      },
+      {
+        "year": 1951,
+        "month": 4,
+        "monthName": "Asadha",
+        "monthNative": "आषाढ़",
+        "start": "2029-06-22",
+        "end": "2029-07-22",
+        "days": 31
+      },
+      {
+        "year": 1951,
+        "month": 5,
+        "monthName": "Sravana",
+        "monthNative": "श्रावण",
+        "start": "2029-07-23",
+        "end": "2029-08-22",
+        "days": 31
+      },
+      {
+        "year": 1951,
+        "month": 6,
+        "monthName": "Bhadra",
+        "monthNative": "भाद्रपद",
+        "start": "2029-08-23",
+        "end": "2029-09-22",
+        "days": 31
+      },
+      {
+        "year": 1951,
+        "month": 7,
+        "monthName": "Asvina",
+        "monthNative": "अश्विन",
+        "start": "2029-09-23",
+        "end": "2029-10-22",
+        "days": 30
+      },
+      {
+        "year": 1951,
+        "month": 8,
+        "monthName": "Kartika",
+        "monthNative": "कार्तिक",
+        "start": "2029-10-23",
+        "end": "2029-11-21",
+        "days": 30
+      },
+      {
+        "year": 1951,
+        "month": 9,
+        "monthName": "Agrahayana",
+        "monthNative": "अग्रहायण",
+        "start": "2029-11-22",
+        "end": "2029-12-21",
+        "days": 30
+      },
+      {
+        "year": 1951,
+        "month": 10,
+        "monthName": "Pausa",
+        "monthNative": "पौष",
+        "start": "2029-12-22",
+        "end": "2030-01-20",
+        "days": 30
+      },
+      {
+        "year": 1951,
+        "month": 11,
+        "monthName": "Magha",
+        "monthNative": "माघ",
+        "start": "2030-01-21",
+        "end": "2030-02-19",
+        "days": 30
+      },
+      {
+        "year": 1951,
+        "month": 12,
+        "monthName": "Phalguna",
+        "monthNative": "फाल्गुन",
+        "start": "2030-02-20",
+        "end": "2030-03-21",
+        "days": 30
+      },
+      {
+        "year": 1952,
+        "month": 1,
+        "monthName": "Chaitra",
+        "monthNative": "चैत्र",
+        "start": "2030-03-22",
+        "end": "2030-04-20",
+        "days": 30
+      },
+      {
+        "year": 1952,
+        "month": 2,
+        "monthName": "Vaisakha",
+        "monthNative": "वैशाख",
+        "start": "2030-04-21",
+        "end": "2030-05-21",
+        "days": 31
+      },
+      {
+        "year": 1952,
+        "month": 3,
+        "monthName": "Jyaistha",
+        "monthNative": "ज्येष्ठ",
+        "start": "2030-05-22",
+        "end": "2030-06-21",
+        "days": 31
+      },
+      {
+        "year": 1952,
+        "month": 4,
+        "monthName": "Asadha",
+        "monthNative": "आषाढ़",
+        "start": "2030-06-22",
+        "end": "2030-07-22",
+        "days": 31
+      },
+      {
+        "year": 1952,
+        "month": 5,
+        "monthName": "Sravana",
+        "monthNative": "श्रावण",
+        "start": "2030-07-23",
+        "end": "2030-08-22",
+        "days": 31
+      },
+      {
+        "year": 1952,
+        "month": 6,
+        "monthName": "Bhadra",
+        "monthNative": "भाद्रपद",
+        "start": "2030-08-23",
+        "end": "2030-09-22",
+        "days": 31
+      },
+      {
+        "year": 1952,
+        "month": 7,
+        "monthName": "Asvina",
+        "monthNative": "अश्विन",
+        "start": "2030-09-23",
+        "end": "2030-10-22",
+        "days": 30
+      },
+      {
+        "year": 1952,
+        "month": 8,
+        "monthName": "Kartika",
+        "monthNative": "कार्तिक",
+        "start": "2030-10-23",
+        "end": "2030-11-21",
+        "days": 30
+      },
+      {
+        "year": 1952,
+        "month": 9,
+        "monthName": "Agrahayana",
+        "monthNative": "अग्रहायण",
+        "start": "2030-11-22",
+        "end": "2030-12-21",
+        "days": 30
+      },
+      {
+        "year": 1952,
+        "month": 10,
+        "monthName": "Pausa",
+        "monthNative": "पौष",
+        "start": "2030-12-22",
+        "end": "2031-01-20",
+        "days": 30
+      }
+    ],
+    "nepali": [
+      {
+        "year": 2082,
+        "month": 10,
+        "monthName": "Magh",
+        "monthNative": "माघ",
+        "start": "2026-01-15",
+        "end": "2026-02-12",
+        "days": 29
+      },
+      {
+        "year": 2082,
+        "month": 11,
+        "monthName": "Falgun",
+        "monthNative": "फाल्गुण",
+        "start": "2026-02-13",
+        "end": "2026-03-14",
+        "days": 30
+      },
+      {
+        "year": 2082,
+        "month": 12,
+        "monthName": "Chaitra",
+        "monthNative": "चैत्र",
+        "start": "2026-03-15",
+        "end": "2026-04-13",
+        "days": 30
+      },
+      {
+        "year": 2083,
+        "month": 1,
+        "monthName": "Baisakh",
+        "monthNative": "बैशाख",
+        "start": "2026-04-14",
+        "end": "2026-05-14",
+        "days": 31
+      },
+      {
+        "year": 2083,
+        "month": 2,
+        "monthName": "Jestha",
+        "monthNative": "जेठ",
+        "start": "2026-05-15",
+        "end": "2026-06-14",
+        "days": 31
+      },
+      {
+        "year": 2083,
+        "month": 3,
+        "monthName": "Asar",
+        "monthNative": "असार",
+        "start": "2026-06-15",
+        "end": "2026-07-16",
+        "days": 32
+      },
+      {
+        "year": 2083,
+        "month": 4,
+        "monthName": "Shrawan",
+        "monthNative": "श्रावण",
+        "start": "2026-07-17",
+        "end": "2026-08-16",
+        "days": 31
+      },
+      {
+        "year": 2083,
+        "month": 5,
+        "monthName": "Bhadra",
+        "monthNative": "भाद्र",
+        "start": "2026-08-17",
+        "end": "2026-09-16",
+        "days": 31
+      },
+      {
+        "year": 2083,
+        "month": 6,
+        "monthName": "Aswin",
+        "monthNative": "आश्विन",
+        "start": "2026-09-17",
+        "end": "2026-10-17",
+        "days": 31
+      },
+      {
+        "year": 2083,
+        "month": 7,
+        "monthName": "Kartik",
+        "monthNative": "कार्तिक",
+        "start": "2026-10-18",
+        "end": "2026-11-16",
+        "days": 30
+      },
+      {
+        "year": 2083,
+        "month": 8,
+        "monthName": "Mangsir",
+        "monthNative": "मंसिर",
+        "start": "2026-11-17",
+        "end": "2026-12-15",
+        "days": 29
+      },
+      {
+        "year": 2083,
+        "month": 9,
+        "monthName": "Poush",
+        "monthNative": "पौष",
+        "start": "2026-12-16",
+        "end": "2027-01-14",
+        "days": 30
+      },
+      {
+        "year": 2083,
+        "month": 10,
+        "monthName": "Magh",
+        "monthNative": "माघ",
+        "start": "2027-01-15",
+        "end": "2027-02-12",
+        "days": 29
+      },
+      {
+        "year": 2083,
+        "month": 11,
+        "monthName": "Falgun",
+        "monthNative": "फाल्गुण",
+        "start": "2027-02-13",
+        "end": "2027-03-14",
+        "days": 30
+      },
+      {
+        "year": 2083,
+        "month": 12,
+        "monthName": "Chaitra",
+        "monthNative": "चैत्र",
+        "start": "2027-03-15",
+        "end": "2027-04-13",
+        "days": 30
+      },
+      {
+        "year": 2084,
+        "month": 1,
+        "monthName": "Baisakh",
+        "monthNative": "बैशाख",
+        "start": "2027-04-14",
+        "end": "2027-05-14",
+        "days": 31
+      },
+      {
+        "year": 2084,
+        "month": 2,
+        "monthName": "Jestha",
+        "monthNative": "जेठ",
+        "start": "2027-05-15",
+        "end": "2027-06-15",
+        "days": 32
+      },
+      {
+        "year": 2084,
+        "month": 3,
+        "monthName": "Asar",
+        "monthNative": "असार",
+        "start": "2027-06-16",
+        "end": "2027-07-16",
+        "days": 31
+      },
+      {
+        "year": 2084,
+        "month": 4,
+        "monthName": "Shrawan",
+        "monthNative": "श्रावण",
+        "start": "2027-07-17",
+        "end": "2027-08-17",
+        "days": 32
+      },
+      {
+        "year": 2084,
+        "month": 5,
+        "monthName": "Bhadra",
+        "monthNative": "भाद्र",
+        "start": "2027-08-18",
+        "end": "2027-09-17",
+        "days": 31
+      },
+      {
+        "year": 2084,
+        "month": 6,
+        "monthName": "Aswin",
+        "monthNative": "आश्विन",
+        "start": "2027-09-18",
+        "end": "2027-10-17",
+        "days": 30
+      },
+      {
+        "year": 2084,
+        "month": 7,
+        "monthName": "Kartik",
+        "monthNative": "कार्तिक",
+        "start": "2027-10-18",
+        "end": "2027-11-16",
+        "days": 30
+      },
+      {
+        "year": 2084,
+        "month": 8,
+        "monthName": "Mangsir",
+        "monthNative": "मंसिर",
+        "start": "2027-11-17",
+        "end": "2027-12-16",
+        "days": 30
+      },
+      {
+        "year": 2084,
+        "month": 9,
+        "monthName": "Poush",
+        "monthNative": "पौष",
+        "start": "2027-12-17",
+        "end": "2028-01-14",
+        "days": 29
+      },
+      {
+        "year": 2084,
+        "month": 10,
+        "monthName": "Magh",
+        "monthNative": "माघ",
+        "start": "2028-01-15",
+        "end": "2028-02-12",
+        "days": 29
+      },
+      {
+        "year": 2084,
+        "month": 11,
+        "monthName": "Falgun",
+        "monthNative": "फाल्गुण",
+        "start": "2028-02-13",
+        "end": "2028-03-13",
+        "days": 30
+      },
+      {
+        "year": 2084,
+        "month": 12,
+        "monthName": "Chaitra",
+        "monthNative": "चैत्र",
+        "start": "2028-03-14",
+        "end": "2028-04-13",
+        "days": 31
+      },
+      {
+        "year": 2085,
+        "month": 1,
+        "monthName": "Baisakh",
+        "monthNative": "बैशाख",
+        "start": "2028-04-14",
+        "end": "2028-05-13",
+        "days": 30
+      },
+      {
+        "year": 2085,
+        "month": 2,
+        "monthName": "Jestha",
+        "monthNative": "जेठ",
+        "start": "2028-05-14",
+        "end": "2028-06-14",
+        "days": 32
+      },
+      {
+        "year": 2085,
+        "month": 3,
+        "monthName": "Asar",
+        "monthNative": "असार",
+        "start": "2028-06-15",
+        "end": "2028-07-15",
+        "days": 31
+      },
+      {
+        "year": 2085,
+        "month": 4,
+        "monthName": "Shrawan",
+        "monthNative": "श्रावण",
+        "start": "2028-07-16",
+        "end": "2028-08-16",
+        "days": 32
+      },
+      {
+        "year": 2085,
+        "month": 5,
+        "monthName": "Bhadra",
+        "monthNative": "भाद्र",
+        "start": "2028-08-17",
+        "end": "2028-09-16",
+        "days": 31
+      },
+      {
+        "year": 2085,
+        "month": 6,
+        "monthName": "Aswin",
+        "monthNative": "आश्विन",
+        "start": "2028-09-17",
+        "end": "2028-10-16",
+        "days": 30
+      },
+      {
+        "year": 2085,
+        "month": 7,
+        "monthName": "Kartik",
+        "monthNative": "कार्तिक",
+        "start": "2028-10-17",
+        "end": "2028-11-15",
+        "days": 30
+      },
+      {
+        "year": 2085,
+        "month": 8,
+        "monthName": "Mangsir",
+        "monthNative": "मंसिर",
+        "start": "2028-11-16",
+        "end": "2028-12-15",
+        "days": 30
+      },
+      {
+        "year": 2085,
+        "month": 9,
+        "monthName": "Poush",
+        "monthNative": "पौष",
+        "start": "2028-12-16",
+        "end": "2029-01-13",
+        "days": 29
+      },
+      {
+        "year": 2085,
+        "month": 10,
+        "monthName": "Magh",
+        "monthNative": "माघ",
+        "start": "2029-01-14",
+        "end": "2029-02-12",
+        "days": 30
+      },
+      {
+        "year": 2085,
+        "month": 11,
+        "monthName": "Falgun",
+        "monthNative": "फाल्गुण",
+        "start": "2029-02-13",
+        "end": "2029-03-13",
+        "days": 29
+      },
+      {
+        "year": 2085,
+        "month": 12,
+        "monthName": "Chaitra",
+        "monthNative": "चैत्र",
+        "start": "2029-03-14",
+        "end": "2029-04-13",
+        "days": 31
+      },
+      {
+        "year": 2086,
+        "month": 1,
+        "monthName": "Baisakh",
+        "monthNative": "बैशाख",
+        "start": "2029-04-14",
+        "end": "2029-05-14",
+        "days": 31
+      },
+      {
+        "year": 2086,
+        "month": 2,
+        "monthName": "Jestha",
+        "monthNative": "जेठ",
+        "start": "2029-05-15",
+        "end": "2029-06-14",
+        "days": 31
+      },
+      {
+        "year": 2086,
+        "month": 3,
+        "monthName": "Asar",
+        "monthNative": "असार",
+        "start": "2029-06-15",
+        "end": "2029-07-16",
+        "days": 32
+      },
+      {
+        "year": 2086,
+        "month": 4,
+        "monthName": "Shrawan",
+        "monthNative": "श्रावण",
+        "start": "2029-07-17",
+        "end": "2029-08-16",
+        "days": 31
+      },
+      {
+        "year": 2086,
+        "month": 5,
+        "monthName": "Bhadra",
+        "monthNative": "भाद्र",
+        "start": "2029-08-17",
+        "end": "2029-09-16",
+        "days": 31
+      },
+      {
+        "year": 2086,
+        "month": 6,
+        "monthName": "Aswin",
+        "monthNative": "आश्विन",
+        "start": "2029-09-17",
+        "end": "2029-10-17",
+        "days": 31
+      },
+      {
+        "year": 2086,
+        "month": 7,
+        "monthName": "Kartik",
+        "monthNative": "कार्तिक",
+        "start": "2029-10-18",
+        "end": "2029-11-16",
+        "days": 30
+      },
+      {
+        "year": 2086,
+        "month": 8,
+        "monthName": "Mangsir",
+        "monthNative": "मंसिर",
+        "start": "2029-11-17",
+        "end": "2029-12-15",
+        "days": 29
+      },
+      {
+        "year": 2086,
+        "month": 9,
+        "monthName": "Poush",
+        "monthNative": "पौष",
+        "start": "2029-12-16",
+        "end": "2030-01-14",
+        "days": 30
+      },
+      {
+        "year": 2086,
+        "month": 10,
+        "monthName": "Magh",
+        "monthNative": "माघ",
+        "start": "2030-01-15",
+        "end": "2030-02-12",
+        "days": 29
+      },
+      {
+        "year": 2086,
+        "month": 11,
+        "monthName": "Falgun",
+        "monthNative": "फाल्गुण",
+        "start": "2030-02-13",
+        "end": "2030-03-14",
+        "days": 30
+      },
+      {
+        "year": 2086,
+        "month": 12,
+        "monthName": "Chaitra",
+        "monthNative": "चैत्र",
+        "start": "2030-03-15",
+        "end": "2030-04-13",
+        "days": 30
+      },
+      {
+        "year": 2087,
+        "month": 1,
+        "monthName": "Baisakh",
+        "monthNative": "बैशाख",
+        "start": "2030-04-14",
+        "end": "2030-05-14",
+        "days": 31
+      },
+      {
+        "year": 2087,
+        "month": 2,
+        "monthName": "Jestha",
+        "monthNative": "जेठ",
+        "start": "2030-05-15",
+        "end": "2030-06-14",
+        "days": 31
+      },
+      {
+        "year": 2087,
+        "month": 3,
+        "monthName": "Asar",
+        "monthNative": "असार",
+        "start": "2030-06-15",
+        "end": "2030-07-16",
+        "days": 32
+      },
+      {
+        "year": 2087,
+        "month": 4,
+        "monthName": "Shrawan",
+        "monthNative": "श्रावण",
+        "start": "2030-07-17",
+        "end": "2030-08-16",
+        "days": 31
+      },
+      {
+        "year": 2087,
+        "month": 5,
+        "monthName": "Bhadra",
+        "monthNative": "भाद्र",
+        "start": "2030-08-17",
+        "end": "2030-09-16",
+        "days": 31
+      },
+      {
+        "year": 2087,
+        "month": 6,
+        "monthName": "Aswin",
+        "monthNative": "आश्विन",
+        "start": "2030-09-17",
+        "end": "2030-10-17",
+        "days": 31
+      },
+      {
+        "year": 2087,
+        "month": 7,
+        "monthName": "Kartik",
+        "monthNative": "कार्तिक",
+        "start": "2030-10-18",
+        "end": "2030-11-16",
+        "days": 30
+      },
+      {
+        "year": 2087,
+        "month": 8,
+        "monthName": "Mangsir",
+        "monthNative": "मंसिर",
+        "start": "2030-11-17",
+        "end": "2030-12-16",
+        "days": 30
+      },
+      {
+        "year": 2087,
+        "month": 9,
+        "monthName": "Poush",
+        "monthNative": "पौष",
+        "start": "2030-12-17",
+        "end": "2031-01-14",
+        "days": 29
+      }
+    ]
+  },
+  "keyDates": [
+    {
+      "calendar": "islamic-umalqura",
+      "event": "First day of Ramadan",
+      "calendarDate": "1 Ramadan 1447 AH",
+      "gregorian": "2026-02-18",
+      "weekday": "Wednesday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Purim",
+      "calendarDate": "14 Adar 5786 AM",
+      "gregorian": "2026-03-03",
+      "weekday": "Tuesday",
+      "note": "Begins at sunset the evening before. In a leap year Purim is in Adar II."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Eid al-Fitr",
+      "calendarDate": "1 Shawwal 1447 AH",
+      "gregorian": "2026-03-20",
+      "weekday": "Friday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "persian",
+      "event": "Nowruz (Persian New Year)",
+      "calendarDate": "1 Farvardin 1405 SH",
+      "gregorian": "2026-03-21",
+      "weekday": "Saturday",
+      "note": null
+    },
+    {
+      "calendar": "indian",
+      "event": "Indian national (Saka) New Year",
+      "calendarDate": "1 Chaitra 1948 Saka",
+      "gregorian": "2026-03-22",
+      "weekday": "Sunday",
+      "note": null
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Passover (first day)",
+      "calendarDate": "15 Nisan 5786 AM",
+      "gregorian": "2026-04-02",
+      "weekday": "Thursday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "persian",
+      "event": "Sizdah Bedar",
+      "calendarDate": "13 Farvardin 1405 SH",
+      "gregorian": "2026-04-02",
+      "weekday": "Thursday",
+      "note": null
+    },
+    {
+      "calendar": "nepali",
+      "event": "Nepali New Year (Nava Barsha)",
+      "calendarDate": "1 Baisakh 2083 BS",
+      "gregorian": "2026-04-14",
+      "weekday": "Tuesday",
+      "note": "Bikram Sambat dates from the nepali-date-converter table; not yet checked against an official Nepali calendar."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Shavuot",
+      "calendarDate": "6 Sivan 5786 AM",
+      "gregorian": "2026-05-22",
+      "weekday": "Friday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Day of Arafah",
+      "calendarDate": "9 Dhuʻl-Hijjah 1447 AH",
+      "gregorian": "2026-05-26",
+      "weekday": "Tuesday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Eid al-Adha",
+      "calendarDate": "10 Dhuʻl-Hijjah 1447 AH",
+      "gregorian": "2026-05-27",
+      "weekday": "Wednesday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Islamic New Year",
+      "calendarDate": "1 Muharram 1448 AH",
+      "gregorian": "2026-06-16",
+      "weekday": "Tuesday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Ashura",
+      "calendarDate": "10 Muharram 1448 AH",
+      "gregorian": "2026-06-25",
+      "weekday": "Thursday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Rosh Hashanah",
+      "calendarDate": "1 Tishri 5787 AM",
+      "gregorian": "2026-09-12",
+      "weekday": "Saturday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Yom Kippur",
+      "calendarDate": "10 Tishri 5787 AM",
+      "gregorian": "2026-09-21",
+      "weekday": "Monday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Sukkot",
+      "calendarDate": "15 Tishri 5787 AM",
+      "gregorian": "2026-09-26",
+      "weekday": "Saturday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Hanukkah (first day)",
+      "calendarDate": "25 Kislev 5787 AM",
+      "gregorian": "2026-12-05",
+      "weekday": "Saturday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "First day of Ramadan",
+      "calendarDate": "1 Ramadan 1448 AH",
+      "gregorian": "2027-02-08",
+      "weekday": "Monday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Eid al-Fitr",
+      "calendarDate": "1 Shawwal 1448 AH",
+      "gregorian": "2027-03-09",
+      "weekday": "Tuesday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "persian",
+      "event": "Nowruz (Persian New Year)",
+      "calendarDate": "1 Farvardin 1406 SH",
+      "gregorian": "2027-03-21",
+      "weekday": "Sunday",
+      "note": null
+    },
+    {
+      "calendar": "indian",
+      "event": "Indian national (Saka) New Year",
+      "calendarDate": "1 Chaitra 1949 Saka",
+      "gregorian": "2027-03-22",
+      "weekday": "Monday",
+      "note": null
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Purim",
+      "calendarDate": "14 Adar II 5787 AM",
+      "gregorian": "2027-03-23",
+      "weekday": "Tuesday",
+      "note": "Begins at sunset the evening before. In a leap year Purim is in Adar II."
+    },
+    {
+      "calendar": "persian",
+      "event": "Sizdah Bedar",
+      "calendarDate": "13 Farvardin 1406 SH",
+      "gregorian": "2027-04-02",
+      "weekday": "Friday",
+      "note": null
+    },
+    {
+      "calendar": "nepali",
+      "event": "Nepali New Year (Nava Barsha)",
+      "calendarDate": "1 Baisakh 2084 BS",
+      "gregorian": "2027-04-14",
+      "weekday": "Wednesday",
+      "note": "Bikram Sambat dates from the nepali-date-converter table; not yet checked against an official Nepali calendar."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Passover (first day)",
+      "calendarDate": "15 Nisan 5787 AM",
+      "gregorian": "2027-04-22",
+      "weekday": "Thursday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Day of Arafah",
+      "calendarDate": "9 Dhuʻl-Hijjah 1448 AH",
+      "gregorian": "2027-05-15",
+      "weekday": "Saturday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Eid al-Adha",
+      "calendarDate": "10 Dhuʻl-Hijjah 1448 AH",
+      "gregorian": "2027-05-16",
+      "weekday": "Sunday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Islamic New Year",
+      "calendarDate": "1 Muharram 1449 AH",
+      "gregorian": "2027-06-06",
+      "weekday": "Sunday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Shavuot",
+      "calendarDate": "6 Sivan 5787 AM",
+      "gregorian": "2027-06-11",
+      "weekday": "Friday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Ashura",
+      "calendarDate": "10 Muharram 1449 AH",
+      "gregorian": "2027-06-15",
+      "weekday": "Tuesday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Rosh Hashanah",
+      "calendarDate": "1 Tishri 5788 AM",
+      "gregorian": "2027-10-02",
+      "weekday": "Saturday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Yom Kippur",
+      "calendarDate": "10 Tishri 5788 AM",
+      "gregorian": "2027-10-11",
+      "weekday": "Monday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Sukkot",
+      "calendarDate": "15 Tishri 5788 AM",
+      "gregorian": "2027-10-16",
+      "weekday": "Saturday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Hanukkah (first day)",
+      "calendarDate": "25 Kislev 5788 AM",
+      "gregorian": "2027-12-25",
+      "weekday": "Saturday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "First day of Ramadan",
+      "calendarDate": "1 Ramadan 1449 AH",
+      "gregorian": "2028-01-28",
+      "weekday": "Friday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Eid al-Fitr",
+      "calendarDate": "1 Shawwal 1449 AH",
+      "gregorian": "2028-02-26",
+      "weekday": "Saturday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Purim",
+      "calendarDate": "14 Adar 5788 AM",
+      "gregorian": "2028-03-12",
+      "weekday": "Sunday",
+      "note": "Begins at sunset the evening before. In a leap year Purim is in Adar II."
+    },
+    {
+      "calendar": "persian",
+      "event": "Nowruz (Persian New Year)",
+      "calendarDate": "1 Farvardin 1407 SH",
+      "gregorian": "2028-03-20",
+      "weekday": "Monday",
+      "note": null
+    },
+    {
+      "calendar": "indian",
+      "event": "Indian national (Saka) New Year",
+      "calendarDate": "1 Chaitra 1950 Saka",
+      "gregorian": "2028-03-21",
+      "weekday": "Tuesday",
+      "note": null
+    },
+    {
+      "calendar": "persian",
+      "event": "Sizdah Bedar",
+      "calendarDate": "13 Farvardin 1407 SH",
+      "gregorian": "2028-04-01",
+      "weekday": "Saturday",
+      "note": null
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Passover (first day)",
+      "calendarDate": "15 Nisan 5788 AM",
+      "gregorian": "2028-04-11",
+      "weekday": "Tuesday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "nepali",
+      "event": "Nepali New Year (Nava Barsha)",
+      "calendarDate": "1 Baisakh 2085 BS",
+      "gregorian": "2028-04-14",
+      "weekday": "Friday",
+      "note": "Bikram Sambat dates from the nepali-date-converter table; not yet checked against an official Nepali calendar."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Day of Arafah",
+      "calendarDate": "9 Dhuʻl-Hijjah 1449 AH",
+      "gregorian": "2028-05-04",
+      "weekday": "Thursday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Eid al-Adha",
+      "calendarDate": "10 Dhuʻl-Hijjah 1449 AH",
+      "gregorian": "2028-05-05",
+      "weekday": "Friday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Islamic New Year",
+      "calendarDate": "1 Muharram 1450 AH",
+      "gregorian": "2028-05-25",
+      "weekday": "Thursday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Shavuot",
+      "calendarDate": "6 Sivan 5788 AM",
+      "gregorian": "2028-05-31",
+      "weekday": "Wednesday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Ashura",
+      "calendarDate": "10 Muharram 1450 AH",
+      "gregorian": "2028-06-03",
+      "weekday": "Saturday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Rosh Hashanah",
+      "calendarDate": "1 Tishri 5789 AM",
+      "gregorian": "2028-09-21",
+      "weekday": "Thursday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Yom Kippur",
+      "calendarDate": "10 Tishri 5789 AM",
+      "gregorian": "2028-09-30",
+      "weekday": "Saturday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Sukkot",
+      "calendarDate": "15 Tishri 5789 AM",
+      "gregorian": "2028-10-05",
+      "weekday": "Thursday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Hanukkah (first day)",
+      "calendarDate": "25 Kislev 5789 AM",
+      "gregorian": "2028-12-13",
+      "weekday": "Wednesday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "First day of Ramadan",
+      "calendarDate": "1 Ramadan 1450 AH",
+      "gregorian": "2029-01-16",
+      "weekday": "Tuesday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Eid al-Fitr",
+      "calendarDate": "1 Shawwal 1450 AH",
+      "gregorian": "2029-02-14",
+      "weekday": "Wednesday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Purim",
+      "calendarDate": "14 Adar 5789 AM",
+      "gregorian": "2029-03-01",
+      "weekday": "Thursday",
+      "note": "Begins at sunset the evening before. In a leap year Purim is in Adar II."
+    },
+    {
+      "calendar": "persian",
+      "event": "Nowruz (Persian New Year)",
+      "calendarDate": "1 Farvardin 1408 SH",
+      "gregorian": "2029-03-20",
+      "weekday": "Tuesday",
+      "note": null
+    },
+    {
+      "calendar": "indian",
+      "event": "Indian national (Saka) New Year",
+      "calendarDate": "1 Chaitra 1951 Saka",
+      "gregorian": "2029-03-22",
+      "weekday": "Thursday",
+      "note": null
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Passover (first day)",
+      "calendarDate": "15 Nisan 5789 AM",
+      "gregorian": "2029-03-31",
+      "weekday": "Saturday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "persian",
+      "event": "Sizdah Bedar",
+      "calendarDate": "13 Farvardin 1408 SH",
+      "gregorian": "2029-04-01",
+      "weekday": "Sunday",
+      "note": null
+    },
+    {
+      "calendar": "nepali",
+      "event": "Nepali New Year (Nava Barsha)",
+      "calendarDate": "1 Baisakh 2086 BS",
+      "gregorian": "2029-04-14",
+      "weekday": "Saturday",
+      "note": "Bikram Sambat dates from the nepali-date-converter table; not yet checked against an official Nepali calendar."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Day of Arafah",
+      "calendarDate": "9 Dhuʻl-Hijjah 1450 AH",
+      "gregorian": "2029-04-23",
+      "weekday": "Monday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Eid al-Adha",
+      "calendarDate": "10 Dhuʻl-Hijjah 1450 AH",
+      "gregorian": "2029-04-24",
+      "weekday": "Tuesday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Islamic New Year",
+      "calendarDate": "1 Muharram 1451 AH",
+      "gregorian": "2029-05-14",
+      "weekday": "Monday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Shavuot",
+      "calendarDate": "6 Sivan 5789 AM",
+      "gregorian": "2029-05-20",
+      "weekday": "Sunday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Ashura",
+      "calendarDate": "10 Muharram 1451 AH",
+      "gregorian": "2029-05-23",
+      "weekday": "Wednesday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Rosh Hashanah",
+      "calendarDate": "1 Tishri 5790 AM",
+      "gregorian": "2029-09-10",
+      "weekday": "Monday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Yom Kippur",
+      "calendarDate": "10 Tishri 5790 AM",
+      "gregorian": "2029-09-19",
+      "weekday": "Wednesday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Sukkot",
+      "calendarDate": "15 Tishri 5790 AM",
+      "gregorian": "2029-09-24",
+      "weekday": "Monday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Hanukkah (first day)",
+      "calendarDate": "25 Kislev 5790 AM",
+      "gregorian": "2029-12-02",
+      "weekday": "Sunday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "First day of Ramadan",
+      "calendarDate": "1 Ramadan 1451 AH",
+      "gregorian": "2030-01-05",
+      "weekday": "Saturday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Eid al-Fitr",
+      "calendarDate": "1 Shawwal 1451 AH",
+      "gregorian": "2030-02-04",
+      "weekday": "Monday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Purim",
+      "calendarDate": "14 Adar II 5790 AM",
+      "gregorian": "2030-03-19",
+      "weekday": "Tuesday",
+      "note": "Begins at sunset the evening before. In a leap year Purim is in Adar II."
+    },
+    {
+      "calendar": "persian",
+      "event": "Nowruz (Persian New Year)",
+      "calendarDate": "1 Farvardin 1409 SH",
+      "gregorian": "2030-03-21",
+      "weekday": "Thursday",
+      "note": null
+    },
+    {
+      "calendar": "indian",
+      "event": "Indian national (Saka) New Year",
+      "calendarDate": "1 Chaitra 1952 Saka",
+      "gregorian": "2030-03-22",
+      "weekday": "Friday",
+      "note": null
+    },
+    {
+      "calendar": "persian",
+      "event": "Sizdah Bedar",
+      "calendarDate": "13 Farvardin 1409 SH",
+      "gregorian": "2030-04-02",
+      "weekday": "Tuesday",
+      "note": null
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Day of Arafah",
+      "calendarDate": "9 Dhuʻl-Hijjah 1451 AH",
+      "gregorian": "2030-04-12",
+      "weekday": "Friday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Eid al-Adha",
+      "calendarDate": "10 Dhuʻl-Hijjah 1451 AH",
+      "gregorian": "2030-04-13",
+      "weekday": "Saturday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "nepali",
+      "event": "Nepali New Year (Nava Barsha)",
+      "calendarDate": "1 Baisakh 2087 BS",
+      "gregorian": "2030-04-14",
+      "weekday": "Sunday",
+      "note": "Bikram Sambat dates from the nepali-date-converter table; not yet checked against an official Nepali calendar."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Passover (first day)",
+      "calendarDate": "15 Nisan 5790 AM",
+      "gregorian": "2030-04-18",
+      "weekday": "Thursday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Islamic New Year",
+      "calendarDate": "1 Muharram 1452 AH",
+      "gregorian": "2030-05-04",
+      "weekday": "Saturday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "Ashura",
+      "calendarDate": "10 Muharram 1452 AH",
+      "gregorian": "2030-05-13",
+      "weekday": "Monday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Shavuot",
+      "calendarDate": "6 Sivan 5790 AM",
+      "gregorian": "2030-06-07",
+      "weekday": "Friday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Rosh Hashanah",
+      "calendarDate": "1 Tishri 5791 AM",
+      "gregorian": "2030-09-28",
+      "weekday": "Saturday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Yom Kippur",
+      "calendarDate": "10 Tishri 5791 AM",
+      "gregorian": "2030-10-07",
+      "weekday": "Monday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Sukkot",
+      "calendarDate": "15 Tishri 5791 AM",
+      "gregorian": "2030-10-12",
+      "weekday": "Saturday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "hebrew",
+      "event": "Hanukkah (first day)",
+      "calendarDate": "25 Kislev 5791 AM",
+      "gregorian": "2030-12-21",
+      "weekday": "Saturday",
+      "note": "Begins at sunset the evening before."
+    },
+    {
+      "calendar": "islamic-umalqura",
+      "event": "First day of Ramadan",
+      "calendarDate": "1 Ramadan 1452 AH",
+      "gregorian": "2030-12-26",
+      "weekday": "Thursday",
+      "note": "Umm al-Qura calendar date. In most countries, including Saudi Arabia, the actual day is announced after the new moon is sighted and can be a day earlier or later."
+    }
+  ]
+}

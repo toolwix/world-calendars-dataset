@@ -24,6 +24,8 @@ configs:
 
 # World Calendars 2026-2030
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24710417.svg)](https://doi.org/10.5281/zenodo.24710417)
+
 Every day from 1 January 2026 to 31 December 2030 in seven calendars side by side, plus the start and length of every month and the Gregorian dates of key days such as the first day of Ramadan, Eid al-Fitr, Rosh Hashanah, Passover, Nowruz and Nepali New Year.
 
 | Calendar id | Calendar | Era |
@@ -87,6 +89,12 @@ The script converts every day from November 2025 to February 2031 with the Date 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use, share and adapt the data, including commercially, if you give credit. Please credit it as:
 
 > Source: ToolWix, [Date Converter](https://toolwix.com/date-converter/)
+
+## Citation
+
+Archived on Zenodo with a permanent DOI that always points to the latest version: [10.5281/zenodo.24710417](https://doi.org/10.5281/zenodo.24710417). Each release also has its own version DOI, listed on the Zenodo page.
+
+> ToolWix (2026). *World Calendars 2026-2030 (Hijri, Hebrew, Persian, Indian, Nepali vs Gregorian)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24710417
 
 ## Updates
 

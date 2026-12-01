@@ -8,7 +8,7 @@ authors:
 license: CC-BY-4.0
 url: "https://toolwix.com/date-converter/"
 repository-code: "https://github.com/toolwix/world-calendars-dataset"
-abstract: "Every day from 1 January 2026 to 31 December 2030 in seven calendars side by side, plus the start and length of every month and the Gregorian dates of key days such as the first day of Ramadan, Eid al-Fitr, Rosh Hashanah, Passover, Nowruz and Nepali New Year."
+abstract: "![DOI](https://doi.org/10.5281/zenodo.24710417)"
 keywords:
   - "calendar"
   - "hijri"

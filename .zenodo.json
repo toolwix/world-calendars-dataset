@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
   "title": "World Calendars 2026-2030 (Hijri, Hebrew, Persian, Indian, Nepali vs Gregorian)",
-  "description": "<p><a href=\"https://zenodo.org/badge/DOI/10.5281/zenodo.24710417.svg\">![DOI</a>](https://doi.org/10.5281/zenodo.24710417)</p><p>Source: ToolWix, <a href=\"https://toolwix.com/date-converter/\">Date Converter</a>. Dataset card, method and sources: README.md.</p>",
+  "description": "<p>Every day from 1 January 2026 to 31 December 2030 in seven calendars side by side, plus the start and length of every month and the Gregorian dates of key days such as the first day of Ramadan, Eid al-Fitr, Rosh Hashanah, Passover, Nowruz and Nepali New Year.</p><p>Source: ToolWix, <a href=\"https://toolwix.com/date-converter/\">Date Converter</a>. Dataset card, method and sources: README.md.</p>",
   "creators": [
     {
       "name": "ToolWix"

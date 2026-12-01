@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please credit this dataset as: Source: ToolWix, Date Converter (https://toolwix.com/date-converter/)"
+type: dataset
+title: "World Calendars 2026-2030 (Hijri, Hebrew, Persian, Indian, Nepali vs Gregorian)"
+authors:
+  - name: ToolWix
+    website: "https://toolwix.com"
+license: CC-BY-4.0
+url: "https://toolwix.com/date-converter/"
+repository-code: "https://github.com/toolwix/world-calendars-dataset"
+abstract: "Every day from 1 January 2026 to 31 December 2030 in seven calendars side by side, plus the start and length of every month and the Gregorian dates of key days such as the first day of Ramadan, Eid al-Fitr, Rosh Hashanah, Passover, Nowruz and Nepali New Year."
+keywords:
+  - "calendar"
+  - "hijri"
+  - "islamic-calendar"
+  - "hebrew-calendar"
+  - "persian-calendar"
+  - "nepali-calendar"
+  - "date-conversion"
